@@ -2,12 +2,6 @@ name: Spring week monitor
 
 on:
   schedule:
-    # Twice an hour. Keep this repo PRIVATE. Private repos get a limited monthly pool of free
-    # Actions minutes (2,000 on the free plan at time of writing - check yours) and every run
-    # bills a full minute. 2 runs/hour is ~1,500 min/month and fits; every 5 minutes
-    # (~8,600 min/month) does not. For checks every few minutes, run
-    # `python monitor.py --loop 300` on an always-on machine instead (see README) and
-    # disable this workflow so you don't get double alerts.
     - cron: "7,37 * * * *"
   workflow_dispatch:
     inputs:
@@ -16,17 +10,16 @@ on:
         type: boolean
         default: false
 
-# Never run two checks at once (they share state.json)
 concurrency:
   group: spring-week-monitor
   cancel-in-progress: false
 
 permissions:
-  contents: write   # lets the job commit state.json back
+  contents: write
 
 jobs:
   monitor:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
