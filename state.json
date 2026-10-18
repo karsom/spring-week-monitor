@@ -1,0 +1,1485 @@
+{
+ "announced": true,
+ "openings": {
+  "simplytk:0651e36c-d370-4be1-bd21-eb95ff1c6c48": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Maven Securities",
+   "deadline": "",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "simplytk",
+   "ids": {
+    "simplytk": [
+     "0651e36c-d370-4be1-bd21-eb95ff1c6c48"
+    ]
+   },
+   "lag": {},
+   "nc": "maven securities",
+   "note": "",
+   "title": "Women in Technology Spring Week 2027",
+   "tk": [
+    "technology",
+    "women"
+   ],
+   "url": "https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8230037"
+  },
+  "simplytk:071f1835-4b58-46bf-8ebd-237914687826": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Bending Spoons",
+   "deadline": "",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "simplytk",
+   "ids": {
+    "simplytk": [
+     "071f1835-4b58-46bf-8ebd-237914687826"
+    ]
+   },
+   "lag": {
+    "simplytk": "13 hours"
+   },
+   "nc": "bending spoons",
+   "note": "",
+   "title": "Spring Week 2027",
+   "tk": [],
+   "url": "https://jobs.bendingspoons.com/positions/6a8b05b7166fa29a78da879c"
+  },
+  "simplytk:15a81958-1d47-4c73-b5b6-f84646ef39a8": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Susquehanna International Group",
+   "deadline": "",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "simplytk",
+   "ids": {
+    "simplytk": [
+     "15a81958-1d47-4c73-b5b6-f84646ef39a8"
+    ]
+   },
+   "lag": {
+    "simplytk": "9 hours"
+   },
+   "nc": "susquehanna international",
+   "note": "",
+   "title": "Discovery Programme 2027",
+   "tk": [
+    "discovery"
+   ],
+   "url": "https://careers.sig.com/jobs/11203"
+  },
+  "simplytk:6ed4a34e-a295-47b1-8999-ce57feb90f06": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "J.P. Morgan",
+   "deadline": "1 Nov",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "simplytk",
+   "ids": {
+    "simplytk": [
+     "6ed4a34e-a295-47b1-8999-ce57feb90f06"
+    ]
+   },
+   "lag": {},
+   "nc": "jp morgan",
+   "note": "",
+   "title": "2027 Spring Insights: Engineer & Innovate",
+   "tk": [
+    "engineer",
+    "innovate"
+   ],
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs?keyword=%22spring+insights%3A+engineer+%26+innovate%22&mode=location"
+  },
+  "simplytk:8366e054-a948-456f-8e3f-d7baea9aae14": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "J.P. Morgan",
+   "deadline": "1 Nov",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "simplytk",
+   "ids": {
+    "simplytk": [
+     "8366e054-a948-456f-8e3f-d7baea9aae14"
+    ]
+   },
+   "lag": {},
+   "nc": "jp morgan",
+   "note": "",
+   "title": "2027 Software Engineer Immersion Program - Summer Internship",
+   "tk": [
+    "engineer",
+    "immersion",
+    "internship",
+    "software",
+    "summer"
+   ],
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774813/"
+  },
+  "simplytk:8407ae3e-0e3c-4907-a410-cd27c021a926": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "EY UK",
+   "deadline": "",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "simplytk",
+   "ids": {
+    "simplytk": [
+     "8407ae3e-0e3c-4907-a410-cd27c021a926"
+    ]
+   },
+   "lag": {},
+   "nc": "ey uk",
+   "note": "",
+   "title": "Discover EY (Technology) - 2027",
+   "tk": [
+    "discover",
+    "ey",
+    "technology"
+   ],
+   "url": "https://ukstudents.ey.com/?jobs=%26program%5B%5D%3D73%26business-area%5B%5D%3D90&paged=0"
+  },
+  "simplytk:9bbcb465-8c53-4d5d-aeb3-1b3697def970": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Marshall Wace",
+   "deadline": "",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "simplytk",
+   "ids": {
+    "simplytk": [
+     "9bbcb465-8c53-4d5d-aeb3-1b3697def970"
+    ]
+   },
+   "lag": {},
+   "nc": "marshall wace",
+   "note": "",
+   "title": "Technology Intern - Summer 2027",
+   "tk": [
+    "intern",
+    "summer",
+    "technology"
+   ],
+   "url": "https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8598324002"
+  },
+  "simplytk:a7ec0f46-3c65-4393-b8d9-2822a95d646a": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Susquehanna International Group",
+   "deadline": "",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "simplytk",
+   "ids": {
+    "simplytk": [
+     "a7ec0f46-3c65-4393-b8d9-2822a95d646a"
+    ]
+   },
+   "lag": {
+    "simplytk": "10 hours"
+   },
+   "nc": "susquehanna international",
+   "note": "",
+   "title": "Discovery Programme: Quantitative Strategy Development",
+   "tk": [
+    "development",
+    "discovery",
+    "quantitative",
+    "strategy"
+   ],
+   "url": "https://careers.sig.com/jobs/11203?lang=en-us"
+  },
+  "simplytk:cce15881-362e-4123-9984-98ba4afd3525": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "MUFG",
+   "deadline": "",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "simplytk",
+   "ids": {
+    "simplytk": [
+     "cce15881-362e-4123-9984-98ba4afd3525"
+    ]
+   },
+   "lag": {},
+   "nc": "mufg",
+   "note": "",
+   "title": "2027 MUFG Insight Event - Breaking Barriers: Social Mobility Insight Day (in person)",
+   "tk": [
+    "barriers",
+    "breaking",
+    "day",
+    "event",
+    "mobility",
+    "mufg",
+    "person",
+    "social"
+   ],
+   "url": "https://mufgub.wd3.myworkdayjobs.com/en-US/MUFG-Careers/job/London/XMLNAME-2027-MUFG-Insight-Event---Breaking-Barriers--Social-Mobility-Insight-Day--in-person-_10078593-WD-1"
+  },
+  "simplytk:cd3e6330-2e8a-43e9-9eb8-3dee747d4907": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Blackstone",
+   "deadline": "",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "simplytk",
+   "ids": {
+    "simplytk": [
+     "cd3e6330-2e8a-43e9-9eb8-3dee747d4907"
+    ]
+   },
+   "lag": {},
+   "nc": "blackstone",
+   "note": "",
+   "title": "2027 EMEA Future Leaders Spring Insight Programme",
+   "tk": [
+    "future",
+    "leaders"
+   ],
+   "url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/London/XMLNAME-2027-EMEA-Future-Leaders-Spring-Insight-Programme_45529"
+  },
+  "trackr:36nfmnd22n": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "EY",
+   "deadline": "",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z",
+    "trackr": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "simplytk": [
+     "80084e86-22a8-4c90-b660-dbd0cb0ba844"
+    ],
+    "trackr": [
+     "36nfmnd22n"
+    ]
+   },
+   "lag": {},
+   "nc": "ey",
+   "note": "Rolling · Eligibility: Women",
+   "title": "Discover EY – Women in Business – 2027",
+   "tk": [
+    "business",
+    "discover",
+    "ey",
+    "women"
+   ],
+   "url": "https://ukstudents.ey.com/?jobs=%26program%5B%5D%3D73%26sub-business-area%5B%5D%3D319&paged=0&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
+  "trackr:3iaj1f7jjo": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "EY",
+   "deadline": "",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z",
+    "trackr": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "simplytk": [
+     "d7cf8827-9a4e-4b3e-a8fc-329653c27ce5"
+    ],
+    "trackr": [
+     "3iaj1f7jjo"
+    ]
+   },
+   "lag": {},
+   "nc": "ey",
+   "note": "Rolling · Eligibility: Social Mobility",
+   "title": "Discover EY – Social Mobility in Business – 2027",
+   "tk": [
+    "business",
+    "discover",
+    "ey",
+    "mobility",
+    "social"
+   ],
+   "url": "https://ukstudents.ey.com/?jobs=%26program%5B%5D%3D73%26sub-business-area%5B%5D%3D227&paged=0&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
+  "trackr:43q4iqsaw4": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Nomura",
+   "deadline": "10 Jan",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z",
+    "trackr": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "simplytk": [
+     "3bd43ae9-e57d-4238-ba3a-050192708686"
+    ],
+    "trackr": [
+     "43q4iqsaw4"
+    ]
+   },
+   "lag": {},
+   "nc": "nomura",
+   "note": "Rolling · Eligibility: Women",
+   "title": "2027 - Women’s Immersion Programme - Global Markets & Investment Banking",
+   "tk": [
+    "banking",
+    "global",
+    "immersion",
+    "investment",
+    "markets",
+    "s",
+    "women"
+   ],
+   "url": "https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/user-598163/xf-1181ef381c7b/candidate/so/pm/1/pl/1/opp/1477-2027-Women-s-Immersion-Programme-Global-Markets-Investment-Banking-London/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
+  "trackr:6jytkc8ecv": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "AAB Group",
+   "deadline": "23 Oct",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z",
+    "trackr": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "simplytk": [
+     "8e25fcaf-5fe7-4c4e-8da0-e69bdd85aea4"
+    ],
+    "trackr": [
+     "6jytkc8ecv"
+    ]
+   },
+   "lag": {},
+   "nc": "aab",
+   "note": "Rolling",
+   "title": "Intern Programme 2027",
+   "tk": [
+    "intern"
+   ],
+   "url": "https://aab.pinpointhq.com/postings/18497790-0ec0-4ecf-a384-53b22c39e9b8?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
+  "trackr:80yd5z8wul": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Susquehanna International Group",
+   "deadline": "",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z",
+    "trackr": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "simplytk": [
+     "447ce486-7ed9-43d5-99af-55e549ff58d9"
+    ],
+    "trackr": [
+     "80yd5z8wul"
+    ]
+   },
+   "lag": {
+    "simplytk": "10 hours"
+   },
+   "nc": "susquehanna international",
+   "note": "",
+   "title": "Discovery Programme: Equity Research",
+   "tk": [
+    "discovery",
+    "equity",
+    "research"
+   ],
+   "url": "https://careers.sig.com/jobs/11573?lang=en-us&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
+  "trackr:aem9hjuzib": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Point72",
+   "deadline": "15 Nov",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z",
+    "trackr": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "simplytk": [
+     "65e54453-2580-4078-a73a-5c049bf977de",
+     "181fb8d7-15dc-4164-b99e-44ab33db4b5a"
+    ],
+    "trackr": [
+     "aem9hjuzib"
+    ]
+   },
+   "lag": {
+    "simplytk": "16 hours"
+   },
+   "nc": "point72",
+   "note": "",
+   "title": "2027 Point72 Academy Spring Insight Programme",
+   "tk": [
+    "academy",
+    "point72"
+   ],
+   "url": "https://job-boards.greenhouse.io/point72/jobs/8845395002?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&gh_src=Trackr&gh_jid=8845395002"
+  },
+  "trackr:b148lz6kau": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Macquarie Group",
+   "deadline": "",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z",
+    "trackr": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "simplytk": [
+     "2643d837-77c2-410c-9b42-18a9d8f2227a",
+     "e3cd35e5-b09c-4cce-a50f-b889db69ab8e"
+    ],
+    "trackr": [
+     "b148lz6kau"
+    ]
+   },
+   "lag": {},
+   "nc": "macquarie",
+   "note": "",
+   "title": "2027 Spring Insight Programme",
+   "tk": [],
+   "url": "https://recruitment.macquarie.com/en_US/careers/JobDetail?jobId=24250&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
+  "trackr:bwo0sfbc68": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Nomura",
+   "deadline": "10 Jan",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z",
+    "trackr": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "simplytk": [
+     "fb67608f-1856-4621-b0b5-c3909ba0c403"
+    ],
+    "trackr": [
+     "bwo0sfbc68"
+    ]
+   },
+   "lag": {},
+   "nc": "nomura",
+   "note": "Rolling",
+   "title": "2027 - Discover Nomura Programme - Insight Programme",
+   "tk": [
+    "discover",
+    "nomura"
+   ],
+   "url": "https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/user-598163/xf-1181ef381c7b/candidate/so/pm/1/pl/1/opp/1478-2027-Discover-Nomura-Programme-Insight-Programme/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
+  "trackr:d3ctigtyse": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Jefferies",
+   "deadline": "30 Nov",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z",
+    "trackr": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "simplytk": [
+     "af65c24f-69b7-4920-a716-3257a26ca4ec"
+    ],
+    "trackr": [
+     "d3ctigtyse"
+    ]
+   },
+   "lag": {},
+   "nc": "jefferies",
+   "note": "Rolling",
+   "title": "2027 Equity Research Spring Week Programme",
+   "tk": [
+    "equity",
+    "research"
+   ],
+   "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/1933-2027-Equity-Research-Spring-Week-Programme-London/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
+  "trackr:ft8e2j9o7q": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Evercore",
+   "deadline": "",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z",
+    "trackr": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "simplytk": [
+     "f691088e-bd14-4323-a553-fce69734b1de"
+    ],
+    "trackr": [
+     "ft8e2j9o7q"
+    ]
+   },
+   "lag": {
+    "simplytk": "11 hours"
+   },
+   "nc": "evercore",
+   "note": "Rolling",
+   "title": "Spring Insight (2027)",
+   "tk": [],
+   "url": "https://jobs.smartrecruiters.com/Wiser/744000153422919-spring-insight-2027-evercore?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&trid=Trackr&dcr_ci=Trackr"
+  },
+  "trackr:h4ticazskz": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Citadel",
+   "deadline": "29 Jan",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z",
+    "trackr": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "simplytk": [
+     "72a1a1a6-9c33-42e5-842c-5a46407c3a3b",
+     "fa6e95fc-1fbb-481a-8e79-694ad76f6d7b"
+    ],
+    "trackr": [
+     "h4ticazskz"
+    ]
+   },
+   "lag": {
+    "simplytk": "20 hours"
+   },
+   "nc": "citadel",
+   "note": "",
+   "title": "Discover Citadel | Citadel Securities",
+   "tk": [
+    "citadel",
+    "discover",
+    "securities"
+   ],
+   "url": "https://www.citadelsecurities.com/careers/programs-and-events/discover-citadel-securities/emea-apply/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
+  "trackr:htqm2hw3ug": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "GSA Capital",
+   "deadline": "",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z",
+    "trackr": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "simplytk": [
+     "e6ad4fba-dfa8-4aac-abfc-4681ffd5517b"
+    ],
+    "trackr": [
+     "htqm2hw3ug"
+    ]
+   },
+   "lag": {
+    "simplytk": "21 hours"
+   },
+   "nc": "gsa capital",
+   "note": "Rolling",
+   "title": "General Trading & Technology Insight Programme - 2027",
+   "tk": [
+    "general",
+    "technology",
+    "trading"
+   ],
+   "url": "https://job-boards.greenhouse.io/embed/job_app?for=gsacapital&token=8870173002&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&gh_src=Trackr"
+  },
+  "trackr:i3unmj92p8": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "J.P. Morgan",
+   "deadline": "1 Nov",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z",
+    "trackr": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "simplytk": [
+     "8409ba3f-4c6a-44e7-bb7b-35375759069a"
+    ],
+    "trackr": [
+     "i3unmj92p8"
+    ]
+   },
+   "lag": {
+    "simplytk": "12 hours"
+   },
+   "nc": "jp morgan",
+   "note": "Rolling",
+   "title": "2027 Spring Insights: Influence & Execute",
+   "tk": [
+    "execute",
+    "influence"
+   ],
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210795468/?utm_medium=tracker&utm_source=Trackr&utm_campaign=UK_Finance_2027&iis=Trackr&sType=Trackr"
+  },
+  "trackr:jo4ayb4gi7": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Rothschild & Co.",
+   "deadline": "1 Nov",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z",
+    "trackr": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "simplytk": [
+     "8515f01d-1d1b-40af-9767-85de4676a9de"
+    ],
+    "trackr": [
+     "jo4ayb4gi7"
+    ]
+   },
+   "lag": {
+    "simplytk": "17 hours"
+   },
+   "nc": "rothschild",
+   "note": "Rolling",
+   "title": "2027 Spring Insight Programme",
+   "tk": [],
+   "url": "https://rothschildandco.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/user-705386/xf-33ec7b62067b/candidate/so/pm/1/pl/2/opp/994-2027-UK-Global-Advisory-Spring-Insight-Programme/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
+  "trackr:jpnkj2dmva": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "National Bank of Canada",
+   "deadline": "23 Oct",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z",
+    "trackr": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "simplytk": [
+     "ad610fe2-8d44-468c-b9d6-db19fa41b485"
+    ],
+    "trackr": [
+     "jpnkj2dmva"
+    ]
+   },
+   "lag": {},
+   "nc": "national bank of canada",
+   "note": "Rolling",
+   "title": "Investment Banking Summer Internship 2027",
+   "tk": [
+    "banking",
+    "internship",
+    "investment",
+    "summer"
+   ],
+   "url": "https://www.linkedin.com/jobs/view/4477992970/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
+  "trackr:khr82wuuqo": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "G-Research",
+   "deadline": "",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z",
+    "trackr": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "simplytk": [
+     "288f8ed1-4833-43d6-b4af-9384215b9ed7",
+     "ac9b5b05-1eff-4dfe-a602-7c6201de21a0"
+    ],
+    "trackr": [
+     "khr82wuuqo"
+    ]
+   },
+   "lag": {
+    "simplytk": "23 hours"
+   },
+   "nc": "g research",
+   "note": "Rolling",
+   "title": "Spring into Quant Finance 2027",
+   "tk": [
+    "finance",
+    "into",
+    "quant"
+   ],
+   "url": "https://share-eu1.hsforms.com/1zMPdeUlqRmmsRkIiUE4NjA2b8apt?utm_campaign=UK_Finance_2027&utm_medium=tracker&_hsenc=p2ANqtz-8iWEGAPAUjzPg5jVL34pblrdMJ8LFNgLjyRRV4tTDHSvKks4MXvQsE3yiK-R3cS6BRanmEE34oGkCc2EMW_LOxVcV59g&_hsmi=144698052&utm_content=144698052&utm_source=Trackr"
+  },
+  "trackr:lurhz8hp3k": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Maven Securities",
+   "deadline": "",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z",
+    "trackr": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "simplytk": [
+     "282a5483-0195-424c-bc34-db6c0c2f5dc1"
+    ],
+    "trackr": [
+     "lurhz8hp3k"
+    ]
+   },
+   "lag": {},
+   "nc": "maven securities",
+   "note": "Rolling · Eligibility: Women",
+   "title": "Women in Trading Spring Week 2027",
+   "tk": [
+    "trading",
+    "women"
+   ],
+   "url": "https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8229982?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&gh_src=Trackr"
+  },
+  "trackr:m0qpd2c88t": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "AmplifyME",
+   "deadline": "",
+   "first_seen": {
+    "trackr": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "trackr": [
+     "m0qpd2c88t"
+    ]
+   },
+   "lag": {},
+   "nc": "amplifyme",
+   "note": "Rolling",
+   "title": "Market & Banking Finance Accelerator",
+   "tk": [
+    "accelerator",
+    "banking",
+    "finance",
+    "market"
+   ],
+   "url": "https://amplifyme.com/for-learners/finance-accelerator-free-experience"
+  },
+  "trackr:mou6225sb0": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Standard Chartered",
+   "deadline": "15 Nov",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z",
+    "trackr": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "simplytk": [
+     "996f986e-4827-4df4-b062-14d09ae38664"
+    ],
+    "trackr": [
+     "mou6225sb0"
+    ]
+   },
+   "lag": {},
+   "nc": "standard chartered",
+   "note": "Rolling",
+   "title": "Spring Insight Programme 2027",
+   "tk": [],
+   "url": "https://jobs.standardchartered.com/job/Spring-Insight-Programme-2027-UK/63951-en_GB?feedid=363857&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
+  "trackr:mpxqrjyhrp": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Susquehanna International Group",
+   "deadline": "",
+   "first_seen": {
+    "trackr": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "trackr": [
+     "mpxqrjyhrp"
+    ]
+   },
+   "lag": {},
+   "nc": "susquehanna international",
+   "note": "",
+   "title": "Discovery Programme: Quantitative Trading",
+   "tk": [
+    "discovery",
+    "quantitative",
+    "trading"
+   ],
+   "url": "https://careers.sig.com/jobs/11203?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
+  "trackr:nwmh8kq61c": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Nomura",
+   "deadline": "10 Jan",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z",
+    "trackr": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "simplytk": [
+     "e1f379d3-0280-4d97-b78a-86223b200d6e"
+    ],
+    "trackr": [
+     "nwmh8kq61c"
+    ]
+   },
+   "lag": {},
+   "nc": "nomura",
+   "note": "Rolling · Eligibility: SEO London",
+   "title": "2027 - Explore Nomura - SEO Programme",
+   "tk": [
+    "explore",
+    "nomura",
+    "seo"
+   ],
+   "url": "https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/user-598163/xf-1181ef381c7b/candidate/so/pm/1/pl/1/opp/1476-2027-Explore-Nomura-SEO-Programme-London/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
+  "trackr:om9uj7jbkl": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Aluna Partners",
+   "deadline": "",
+   "first_seen": {
+    "trackr": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "trackr": [
+     "om9uj7jbkl"
+    ]
+   },
+   "lag": {},
+   "nc": "aluna partners",
+   "note": "Rolling",
+   "title": "Spring Internship",
+   "tk": [
+    "internship"
+   ],
+   "url": "https://jobs.recruit.charliehr.com/alunapartners/spring-internship-40dd97e1-ce81-4456-83df-f7b5e6f2a6f3/view-job?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&q=desc&isFrame=true"
+  },
+  "trackr:osvxy5j24f": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Kline Hill Partners",
+   "deadline": "",
+   "first_seen": {
+    "trackr": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "trackr": [
+     "osvxy5j24f"
+    ]
+   },
+   "lag": {},
+   "nc": "kline hill partners",
+   "note": "Rolling",
+   "title": "Summer 2027 Intern",
+   "tk": [
+    "intern",
+    "summer"
+   ],
+   "url": "https://klinehill.bamboohr.com/careers/132?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr"
+  },
+  "trackr:phxn0812hq": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Trackr",
+   "deadline": "23 Oct",
+   "first_seen": {
+    "trackr": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "trackr": [
+     "phxn0812hq"
+    ]
+   },
+   "lag": {},
+   "nc": "trackr",
+   "note": "Rolling",
+   "title": "Trackr Academy - Autumn 2026",
+   "tk": [
+    "academy",
+    "autumn",
+    "trackr"
+   ],
+   "url": "https://academy.the-trackr.com/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
+  "trackr:pz7tiig074": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "EY",
+   "deadline": "",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z",
+    "trackr": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "simplytk": [
+     "f472a9db-2c6a-4545-8765-db4722490c9a"
+    ],
+    "trackr": [
+     "pz7tiig074"
+    ]
+   },
+   "lag": {},
+   "nc": "ey",
+   "note": "Rolling · Eligibility: Black Heritage",
+   "title": "Discover EY – Black Heritage in Business – 2027",
+   "tk": [
+    "black",
+    "business",
+    "discover",
+    "ey",
+    "heritage"
+   ],
+   "url": "https://ukstudents.ey.com/?jobs=%26program%5B%5D%3D73%26sub-business-area%5B%5D%3D224&paged=0&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
+  "trackr:q3jfe1w65q": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "J.P. Morgan",
+   "deadline": "1 Nov",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z",
+    "trackr": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "simplytk": [
+     "93cad244-68f5-4c96-a204-1078e5259670"
+    ],
+    "trackr": [
+     "q3jfe1w65q"
+    ]
+   },
+   "lag": {
+    "simplytk": "12 hours"
+   },
+   "nc": "jp morgan",
+   "note": "Rolling",
+   "title": "2027 Spring Insights: Analyse & Trade",
+   "tk": [
+    "analyse",
+    "trade"
+   ],
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210795361/?utm_medium=tracker&utm_source=Trackr&utm_campaign=UK_Finance_2027&iis=Trackr&sType=Trackr"
+  },
+  "trackr:q506q7skiz": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Optiver",
+   "deadline": "6 Dec",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z",
+    "trackr": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "simplytk": [
+     "e8d59a9a-a8b0-4a7f-89f4-8a8782340597"
+    ],
+    "trackr": [
+     "q506q7skiz"
+    ]
+   },
+   "lag": {
+    "simplytk": "15 hours"
+   },
+   "nc": "optiver",
+   "note": "",
+   "title": "FutureFocus: Quants 2027",
+   "tk": [
+    "futurefocus",
+    "quants"
+   ],
+   "url": "https://grnh.se/z8d26oow2us"
+  },
+  "trackr:qmlcaz01ox": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Rothschild & Co.",
+   "deadline": "1 Nov",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z",
+    "trackr": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "simplytk": [
+     "14687275-5f3d-45ca-b4b8-f5ad9f7a1927"
+    ],
+    "trackr": [
+     "qmlcaz01ox"
+    ]
+   },
+   "lag": {
+    "simplytk": "17 hours"
+   },
+   "nc": "rothschild",
+   "note": "Rolling",
+   "title": "2027 Women's Horizon Insight Programme",
+   "tk": [
+    "horizon",
+    "s",
+    "women"
+   ],
+   "url": "https://rothschildandco.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/user-705386/xf-33ec7b62067b/candidate/so/pm/1/pl/2/opp/996-2027-UK-Global-Advisory-Women-s-Horizon-Insight-Programme-London/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
+  "trackr:qptytl3uh8": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "GIC",
+   "deadline": "",
+   "first_seen": {
+    "trackr": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "trackr": [
+     "qptytl3uh8"
+    ]
+   },
+   "lag": {},
+   "nc": "gic",
+   "note": "Rolling",
+   "title": "GIC Internship Programme 2027",
+   "tk": [
+    "gic",
+    "internship"
+   ],
+   "url": "https://gic.careers/programmes/gic-internship-programme/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
+  "trackr:r797g7a68k": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "BlackRock",
+   "deadline": "4 Dec",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z",
+    "trackr": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "simplytk": [
+     "cb1439cc-f59e-4898-b8ad-71014315b3a3"
+    ],
+    "trackr": [
+     "r797g7a68k"
+    ]
+   },
+   "lag": {},
+   "nc": "blackrock",
+   "note": "",
+   "title": "2027 Spring Insight Event - EMEA",
+   "tk": [
+    "event"
+   ],
+   "url": "https://blackrock.tal.net/vx/lang-en-GB/mobile-0/brand-3/user-1735377/xf-bce35dd61046/candidate/so/pm/1/pl/1/opp/12223-2027-Spring-Insight-Event-EMEA/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
+  "trackr:rzqmz1a0ui": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Virtu Financial",
+   "deadline": "",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z",
+    "trackr": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "simplytk": [
+     "6ef30b4c-b197-437d-9e0d-f4846ec7fa72"
+    ],
+    "trackr": [
+     "rzqmz1a0ui"
+    ]
+   },
+   "lag": {
+    "simplytk": "22 hours"
+   },
+   "nc": "virtu financial",
+   "note": "Rolling · Eligibility: Women",
+   "title": "Women's Winternship",
+   "tk": [
+    "s",
+    "winternship",
+    "women"
+   ],
+   "url": "https://job-boards.greenhouse.io/virtu/jobs/8551689002?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&gh_src=Trackr"
+  },
+  "trackr:s9c3k1k9w9": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Wells Fargo",
+   "deadline": "",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z",
+    "trackr": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "simplytk": [
+     "aacec3ee-76ba-495d-a02d-c2467c4cc2fe"
+    ],
+    "trackr": [
+     "s9c3k1k9w9"
+    ]
+   },
+   "lag": {
+    "simplytk": "16 hours"
+   },
+   "nc": "wells fargo",
+   "note": "Rolling",
+   "title": "Spring Week 2027",
+   "tk": [],
+   "url": "https://talent.wellsfargojobs.com/flows/spring2027?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
+  "trackr:smugjc9mec": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "GSA Capital",
+   "deadline": "",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z",
+    "trackr": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "simplytk": [
+     "ef8b2476-ae90-4b6f-b262-08b895292391"
+    ],
+    "trackr": [
+     "smugjc9mec"
+    ]
+   },
+   "lag": {},
+   "nc": "gsa capital",
+   "note": "Rolling · Eligibility: Women",
+   "title": "Women in Trading Insight Programme - 2027",
+   "tk": [
+    "trading",
+    "women"
+   ],
+   "url": "https://job-boards.greenhouse.io/embed/job_app?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&gh_src=Trackr&for=gsacapital&token=8518528002"
+  },
+  "trackr:swfk289roc": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "PwC",
+   "deadline": "",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z",
+    "trackr": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "simplytk": [
+     "00b85eea-2cbe-4613-ad4b-4237bbebe8be"
+    ],
+    "trackr": [
+     "swfk289roc"
+    ]
+   },
+   "lag": {
+    "simplytk": "13 hours"
+   },
+   "nc": "pwc",
+   "note": "Rolling · Eligibility: Black Heritage",
+   "title": "Black Talent in Business",
+   "tk": [
+    "black",
+    "business",
+    "talent"
+   ],
+   "url": "https://jobs.pwc.co.uk/earlycareers/uk/en/search-results?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&keywords=%22black+talent+in+business%22"
+  },
+  "trackr:tk2zld3ulx": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Future Planet Capital",
+   "deadline": "2 Nov",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z",
+    "trackr": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "simplytk": [
+     "a70ce949-4574-4977-9160-be2242d830a6"
+    ],
+    "trackr": [
+     "tk2zld3ulx"
+    ]
+   },
+   "lag": {
+    "simplytk": "16 hours"
+   },
+   "nc": "future planet capital",
+   "note": "Rolling",
+   "title": "Venture Capital Micro-Internship - December 2026",
+   "tk": [
+    "capital",
+    "december",
+    "internship",
+    "micro",
+    "venture"
+   ],
+   "url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=wVsTnFuMOke0zjQMrZqPi8sxwioP9yNPq8C9XAxuUwtUMDk5QVFUWEdXUkM3QzM0NFJJNVEzS1VCUC4u&utm_source=Trackr&utm_medium=tracker&utm_content=ap_y3q43skhdv&utm_campaign=UK_Finance_2027"
+  },
+  "trackr:u8dijnxovp": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Jefferies",
+   "deadline": "30 Nov",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z",
+    "trackr": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "simplytk": [
+     "19a5a46a-a291-468f-a4c2-066bc3218847"
+    ],
+    "trackr": [
+     "u8dijnxovp"
+    ]
+   },
+   "lag": {},
+   "nc": "jefferies",
+   "note": "Rolling",
+   "title": "2027 Investment Banking Spring Week Programme",
+   "tk": [
+    "banking",
+    "investment"
+   ],
+   "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/1934-2027-Investment-Banking-Spring-Week-Programme-London/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
+  "trackr:wa26gblfe1": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Jane Street",
+   "deadline": "8 Nov",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z",
+    "trackr": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "simplytk": [
+     "2d3d41c7-c6b9-4e92-b05f-248f62984606"
+    ],
+    "trackr": [
+     "wa26gblfe1"
+    ]
+   },
+   "lag": {},
+   "nc": "jane street",
+   "note": "Rolling",
+   "title": "FOCUS / FTTP",
+   "tk": [
+    "focus",
+    "fttp"
+   ],
+   "url": "https://www.janestreet.com/join-jane-street/programs-and-events/?location=europe&program-type=university&event-type=all-events&show-programs=true&show-events=true&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
+  "trackr:wm6l0zymsy": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "PwC",
+   "deadline": "",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z",
+    "trackr": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "simplytk": [
+     "2cc00775-252e-489a-ac88-dfbfb59d12fa"
+    ],
+    "trackr": [
+     "wm6l0zymsy"
+    ]
+   },
+   "lag": {
+    "simplytk": "13 hours"
+   },
+   "nc": "pwc",
+   "note": "Rolling · Eligibility: Women",
+   "title": "Women in Business",
+   "tk": [
+    "business",
+    "women"
+   ],
+   "url": "https://jobs.pwc.co.uk/earlycareers/uk/en/search-results?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&keywords=%22women+in+business%22"
+  },
+  "trackr:wtjqkwxtza": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "UBS",
+   "deadline": "31 Oct",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z",
+    "trackr": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "simplytk": [
+     "0ba9ded3-a710-4e6c-88c9-933b7aff3ac7"
+    ],
+    "trackr": [
+     "wtjqkwxtza"
+    ]
+   },
+   "lag": {
+    "simplytk": "9 hours"
+   },
+   "nc": "ubs",
+   "note": "Rolling",
+   "title": "2027 Tomorrow's Talent & Spring Insight Program",
+   "tk": [
+    "s",
+    "talent",
+    "tomorrow"
+   ],
+   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&partnerid=25008&siteid=5131&PageType=JobDetails&jobid=351789"
+  },
+  "trackr:xz8xvujvhm": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "J.P. Morgan",
+   "deadline": "1 Nov",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z",
+    "trackr": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "simplytk": [
+     "83b22df8-fed6-44c8-b9f4-68216ac257f9"
+    ],
+    "trackr": [
+     "xz8xvujvhm"
+    ]
+   },
+   "lag": {
+    "simplytk": "12 hours"
+   },
+   "nc": "jp morgan",
+   "note": "Rolling",
+   "title": "2027 Spring Insights: Shape & Advance",
+   "tk": [
+    "advance",
+    "shape"
+   ],
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210795382/?utm_medium=tracker&utm_source=Trackr&utm_campaign=UK_Finance_2027&iis=Trackr&sType=Trackr"
+  },
+  "trackr:zm5uycs3gt": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "PwC",
+   "deadline": "",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z",
+    "trackr": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "simplytk": [
+     "3606d772-701f-45cd-83f0-03813df5dd41"
+    ],
+    "trackr": [
+     "zm5uycs3gt"
+    ]
+   },
+   "lag": {
+    "simplytk": "13 hours"
+   },
+   "nc": "pwc",
+   "note": "Rolling · Eligibility: Social Mobility",
+   "title": "Advancing Social Mobility",
+   "tk": [
+    "advancing",
+    "mobility",
+    "social"
+   ],
+   "url": "https://jobs.pwc.co.uk/earlycareers/uk/en/search-results?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&keywords=%22advancing+social+mobility%22"
+  },
+  "trackr:zq8mmes86e": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "J.P. Morgan",
+   "deadline": "1 Nov",
+   "first_seen": {
+    "simplytk": "2026-10-18T21:40:48Z",
+    "trackr": "2026-10-18T21:40:48Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "simplytk": [
+     "a854dff5-dc1b-4424-9260-694bb0da7692"
+    ],
+    "trackr": [
+     "zq8mmes86e"
+    ]
+   },
+   "lag": {
+    "simplytk": "12 hours"
+   },
+   "nc": "jp morgan",
+   "note": "Rolling",
+   "title": "2027 Spring Insights: Advise & Invest",
+   "tk": [
+    "advise",
+    "invest"
+   ],
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210795419/?utm_medium=tracker&utm_source=Trackr&utm_campaign=UK_Finance_2027&iis=Trackr&sType=Trackr"
+  }
+ },
+ "sources": {
+  "simplytk": {
+   "fail_alerted": false,
+   "fails": 0,
+   "last_count": 50,
+   "seeded": true
+  },
+  "trackr": {
+   "fail_alerted": false,
+   "fails": 0,
+   "last_count": 42,
+   "seeded": true
+  }
+ },
+ "version": 1
+}
