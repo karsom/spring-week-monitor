@@ -395,7 +395,7 @@ def run_once(state: dict, fetchers: dict, send, now: datetime, log=print) -> int
         if e.get("alerted") or e.get("attempts", 0) >= MAX_SEND_ATTEMPTS:
             continue
         try:
-            send(f"New spring week: {e['company']}", build_message(e), e.get("url") or None, 4, ["bell"])
+            send(f"New spring week: {e['company']}", build_message(e), e.get("url") or None, 5, ["bell"])
             e["alerted"] = True
             sent += 1
         except Exception as exc:  # noqa: BLE001
