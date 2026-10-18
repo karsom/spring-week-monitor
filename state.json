@@ -1,6 +1,32 @@
 {
  "announced": true,
  "openings": {
+  "simplytk:005d0aaf-1970-414f-afa6-c43170474be3": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Verition Fund Management",
+   "deadline": "",
+   "first_seen": {
+    "simplytk": "2026-10-18T23:36:48Z"
+   },
+   "first_source": "simplytk",
+   "ids": {
+    "simplytk": [
+     "005d0aaf-1970-414f-afa6-c43170474be3"
+    ]
+   },
+   "lag": {
+    "simplytk": "16 hours"
+   },
+   "nc": "verition fund management",
+   "note": "",
+   "title": "2027 Investment Internship",
+   "tk": [
+    "internship",
+    "investment"
+   ],
+   "url": "https://www.verition.com/open-positions?gh_jid=5239291007"
+  },
   "simplytk:0651e36c-d370-4be1-bd21-eb95ff1c6c48": {
    "alerted": true,
    "attempts": 0,
