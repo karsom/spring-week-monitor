@@ -519,6 +519,33 @@
    ],
    "url": "https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/user-598163/xf-1181ef381c7b/candidate/so/pm/1/pl/1/opp/1478-2027-Discover-Nomura-Programme-Insight-Programme/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
   },
+  "trackr:c1pbq2vql6": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Lazard",
+   "deadline": "20 Nov",
+   "first_seen": {
+    "simplytk": "2026-10-19T15:31:42Z",
+    "trackr": "2026-10-19T15:31:42Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "simplytk": [
+     "b3c41dde-0440-44ff-8322-d24dce85840b"
+    ],
+    "trackr": [
+     "c1pbq2vql6"
+    ]
+   },
+   "lag": {
+    "simplytk": "10 hours"
+   },
+   "nc": "lazard",
+   "note": "Rolling",
+   "title": "2027 Spring Insight Programme",
+   "tk": [],
+   "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardStudentCareers/job/6743?location=United+Kingdom&locationId=300000000798427&locationLevel=country&mode=location&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&iis=Trackr&sType=Trackr"
+  },
   "trackr:d3ctigtyse": {
    "alerted": true,
    "attempts": 0,
@@ -936,6 +963,36 @@
    ],
    "url": "https://klinehill.bamboohr.com/careers/132?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr"
   },
+  "trackr:pdvjumsh4k": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Caledonia Investments",
+   "deadline": "6 Nov",
+   "first_seen": {
+    "simplytk": "2026-10-19T15:31:42Z",
+    "trackr": "2026-10-19T15:31:42Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "simplytk": [
+     "e3036c11-26ca-494d-bb5e-05eb8b6a054d"
+    ],
+    "trackr": [
+     "pdvjumsh4k"
+    ]
+   },
+   "lag": {
+    "simplytk": "10 hours"
+   },
+   "nc": "caledonia investments",
+   "note": "",
+   "title": "2027 Summer Internship",
+   "tk": [
+    "internship",
+    "summer"
+   ],
+   "url": "https://apptrkr.io/caledonia-investments/caledonia-investments-2027-summer-internship/caledonia-investments-summer-internship-2027?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
   "trackr:phxn0812hq": {
    "alerted": true,
    "attempts": 0,
@@ -1137,6 +1194,38 @@
     "event"
    ],
    "url": "https://blackrock.tal.net/vx/lang-en-GB/mobile-0/brand-3/user-1735377/xf-bce35dd61046/candidate/so/pm/1/pl/1/opp/12223-2027-Spring-Insight-Event-EMEA/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
+  "trackr:rdnqrmhoi3": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Scotiabank",
+   "deadline": "",
+   "first_seen": {
+    "simplytk": "2026-10-19T15:31:42Z",
+    "trackr": "2026-10-19T15:31:42Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "simplytk": [
+     "3bc7dfd1-6265-482f-842b-e34ad416c202"
+    ],
+    "trackr": [
+     "rdnqrmhoi3"
+    ]
+   },
+   "lag": {
+    "simplytk": "12 hours"
+   },
+   "nc": "scotiabank",
+   "note": "Rolling · Eligibility: Women",
+   "title": "2027 UpLIFTED: Women In Finance Development Programme",
+   "tk": [
+    "development",
+    "finance",
+    "uplifted",
+    "women"
+   ],
+   "url": "https://jobs.scotiabank.com/job/London-%28UK%29-2027-UK-UpLIFTED-Women-In-Finance-Development-Programme-ENG/607127217/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
   },
   "trackr:rzqmz1a0ui": {
    "alerted": true,
@@ -1501,13 +1590,13 @@
   "simplytk": {
    "fail_alerted": false,
    "fails": 0,
-   "last_count": 49,
+   "last_count": 50,
    "seeded": true
   },
   "trackr": {
    "fail_alerted": false,
    "fails": 0,
-   "last_count": 42,
+   "last_count": 45,
    "seeded": true
   }
  },
