@@ -1089,10 +1089,14 @@
    "company": "GIC",
    "deadline": "",
    "first_seen": {
+    "simplytk": "2026-10-19T07:41:03Z",
     "trackr": "2026-10-18T21:40:48Z"
    },
    "first_source": "trackr",
    "ids": {
+    "simplytk": [
+     "bb706b61-f3ab-4770-b1d2-392a8172412c"
+    ],
     "trackr": [
      "qptytl3uh8"
     ]
@@ -1497,7 +1501,7 @@
   "simplytk": {
    "fail_alerted": false,
    "fails": 0,
-   "last_count": 50,
+   "last_count": 49,
    "seeded": true
   },
   "trackr": {
