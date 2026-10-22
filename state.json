@@ -546,6 +546,36 @@
    "tk": [],
    "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardStudentCareers/job/6743?location=United+Kingdom&locationId=300000000798427&locationLevel=country&mode=location&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&iis=Trackr&sType=Trackr"
   },
+  "trackr:c5e1w9fsai": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Morgan Stanley",
+   "deadline": "",
+   "first_seen": {
+    "simplytk": "2026-10-22T13:10:34Z",
+    "trackr": "2026-10-22T13:10:34Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "simplytk": [
+     "eb266668-0bbc-4778-aa02-e415fca2aa3d"
+    ],
+    "trackr": [
+     "c5e1w9fsai"
+    ]
+   },
+   "lag": {
+    "simplytk": "9 hours"
+   },
+   "nc": "morgan stanley",
+   "note": "Rolling",
+   "title": "2027 Spring Insight: Operations (Glasgow)",
+   "tk": [
+    "glasgow",
+    "operations"
+   ],
+   "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/2/opp/22398-2027-Spring-Insight-Operations-Glasgow/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
   "trackr:d3ctigtyse": {
    "alerted": true,
    "attempts": 0,
@@ -1596,7 +1626,7 @@
   "trackr": {
    "fail_alerted": false,
    "fails": 0,
-   "last_count": 44,
+   "last_count": 45,
    "seeded": true
   }
  },
