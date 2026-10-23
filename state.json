@@ -1753,6 +1753,36 @@
    ],
    "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&partnerid=25008&siteid=5131&PageType=JobDetails&jobid=351789"
   },
+  "trackr:xsreg3ki3s": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "APR Actuarial Solutions",
+   "deadline": "16 Nov",
+   "first_seen": {
+    "simplytk": "2026-10-23T15:25:18Z",
+    "trackr": "2026-10-23T15:25:18Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "simplytk": [
+     "012178fa-7e53-472c-aec2-d55642f46108"
+    ],
+    "trackr": [
+     "xsreg3ki3s"
+    ]
+   },
+   "lag": {
+    "simplytk": "13 hours"
+   },
+   "nc": "apr actuarial solutions",
+   "note": "Rolling",
+   "title": "APR Actuarial Insight Programme",
+   "tk": [
+    "actuarial",
+    "apr"
+   ],
+   "url": "https://aprllp.com/actuarial-insight-programme/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
   "trackr:xz8xvujvhm": {
    "alerted": true,
    "attempts": 0,
