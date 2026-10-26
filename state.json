@@ -795,6 +795,36 @@
    "tk": [],
    "url": "https://jobs.smartrecruiters.com/Wiser/744000153422919-spring-insight-2027-evercore?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&trid=Trackr&dcr_ci=Trackr"
   },
+  "trackr:gsis0vcbcc": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Houlihan Lokey",
+   "deadline": "29 Nov",
+   "first_seen": {
+    "simplytk": "2026-10-26T20:43:36Z",
+    "trackr": "2026-10-26T20:43:36Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "simplytk": [
+     "fc8dd146-0e9d-4300-98d9-9c6a1f981d77"
+    ],
+    "trackr": [
+     "gsis0vcbcc"
+    ]
+   },
+   "lag": {
+    "simplytk": "16 hours"
+   },
+   "nc": "houlihan lokey",
+   "note": "",
+   "title": "2027 Spring Insight Week - Corporate Finance",
+   "tk": [
+    "corporate",
+    "finance"
+   ],
+   "url": "https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/XMLNAME-2027-Spring-Insight-Week---Corporate-Finance_R3694?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr"
+  },
   "trackr:h4ticazskz": {
    "alerted": true,
    "attempts": 0,
@@ -1945,7 +1975,7 @@
   "trackr": {
    "fail_alerted": false,
    "fails": 0,
-   "last_count": 51,
+   "last_count": 52,
    "seeded": true
   }
  },
