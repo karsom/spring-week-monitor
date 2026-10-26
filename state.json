@@ -1011,6 +1011,36 @@
    ],
    "url": "https://share-eu1.hsforms.com/1zMPdeUlqRmmsRkIiUE4NjA2b8apt?utm_campaign=UK_Finance_2027&utm_medium=tracker&_hsenc=p2ANqtz-8iWEGAPAUjzPg5jVL34pblrdMJ8LFNgLjyRRV4tTDHSvKks4MXvQsE3yiK-R3cS6BRanmEE34oGkCc2EMW_LOxVcV59g&_hsmi=144698052&utm_content=144698052&utm_source=Trackr"
   },
+  "trackr:kmqy9l04m7": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "BNP Paribas",
+   "deadline": "",
+   "first_seen": {
+    "simplytk": "2026-10-26T15:07:14Z",
+    "trackr": "2026-10-26T15:07:14Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "simplytk": [
+     "db3e54f7-c8f4-4a8c-a0d3-3fd9d5713b97"
+    ],
+    "trackr": [
+     "kmqy9l04m7"
+    ]
+   },
+   "lag": {
+    "simplytk": "10 hours"
+   },
+   "nc": "bnp paribas",
+   "note": "Rolling",
+   "title": "2027 Spring Insight - Global Banking",
+   "tk": [
+    "banking",
+    "global"
+   ],
+   "url": "https://bwelcome.hr.bnpparibas/en_US/externalcareers/JobDetails?jobId=112595&source=Trackr&site=group.bnpparibas&campaignReal=0&src=Trackr&offerID=UKECGBSpring01&entityID=94&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
   "trackr:lurhz8hp3k": {
    "alerted": true,
    "attempts": 0,
@@ -1221,6 +1251,36 @@
     "summer"
    ],
    "url": "https://klinehill.bamboohr.com/careers/132?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr"
+  },
+  "trackr:owofr2iqg3": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "BNP Paribas",
+   "deadline": "",
+   "first_seen": {
+    "simplytk": "2026-10-26T15:07:14Z",
+    "trackr": "2026-10-26T15:07:14Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "simplytk": [
+     "2b4fd97b-72a6-41bc-b9a7-bb8d71974b1d"
+    ],
+    "trackr": [
+     "owofr2iqg3"
+    ]
+   },
+   "lag": {
+    "simplytk": "10 hours"
+   },
+   "nc": "bnp paribas",
+   "note": "Rolling",
+   "title": "2027 Spring Insight - Global Markets",
+   "tk": [
+    "global",
+    "markets"
+   ],
+   "url": "https://bwelcome.hr.bnpparibas/en_US/externalcareers/JobDetails?jobId=112930&source=Trackr&site=group.bnpparibas&campaignReal=0&src=Trackr&offerID=UKECGMSpring01&entityID=94&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
   },
   "trackr:pdvjumsh4k": {
    "alerted": true,
@@ -1885,7 +1945,7 @@
   "trackr": {
    "fail_alerted": false,
    "fails": 0,
-   "last_count": 49,
+   "last_count": 51,
    "seeded": true
   }
  },
