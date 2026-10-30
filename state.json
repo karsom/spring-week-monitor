@@ -1974,7 +1974,7 @@
   },
   "trackr": {
    "fail_alerted": false,
-   "fails": 0,
+   "fails": 1,
    "last_count": 52,
    "seeded": true
   }
