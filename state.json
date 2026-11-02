@@ -27,6 +27,35 @@
    ],
    "url": "https://www.verition.com/open-positions?gh_jid=5239291007"
   },
+  "simplytk:041a6777-f89f-49bc-a329-6bcb02f9f9bf": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Deutsche Bank",
+   "deadline": "8 Nov",
+   "first_seen": {
+    "simplytk": "2026-11-02T21:30:46Z"
+   },
+   "first_source": "simplytk",
+   "ids": {
+    "simplytk": [
+     "041a6777-f89f-49bc-a329-6bcb02f9f9bf"
+    ]
+   },
+   "lag": {
+    "simplytk": "21 hours"
+   },
+   "nc": "deutsche bank",
+   "note": "",
+   "title": "Spring into Banking Programme 2027 - Technology, Data & Innovation",
+   "tk": [
+    "banking",
+    "data",
+    "innovation",
+    "into",
+    "technology"
+   ],
+   "url": "https://db.recsolu.com/jobs/aOi9D9qBygjJAEJsHp9hXQ"
+  },
   "simplytk:0651e36c-d370-4be1-bd21-eb95ff1c6c48": {
    "alerted": true,
    "attempts": 0,
@@ -98,6 +127,35 @@
     "discovery"
    ],
    "url": "https://careers.sig.com/jobs/11203"
+  },
+  "simplytk:21f04bb0-5e0d-47b1-8a12-266d9f3295dd": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Deutsche Bank",
+   "deadline": "8 Nov",
+   "first_seen": {
+    "simplytk": "2026-11-02T21:30:46Z"
+   },
+   "first_source": "simplytk",
+   "ids": {
+    "simplytk": [
+     "21f04bb0-5e0d-47b1-8a12-266d9f3295dd"
+    ]
+   },
+   "lag": {
+    "simplytk": "21 hours"
+   },
+   "nc": "deutsche bank",
+   "note": "",
+   "title": "Spring into Banking Programme 2027 - Fixed Income & Currencies",
+   "tk": [
+    "banking",
+    "currencies",
+    "fixed",
+    "income",
+    "into"
+   ],
+   "url": "https://db.recsolu.com/jobs/IJT6My4UBySP8jDc1DmeQw"
   },
   "simplytk:6ed4a34e-a295-47b1-8999-ce57feb90f06": {
    "alerted": true,
@@ -281,6 +339,35 @@
     "leaders"
    ],
    "url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/London/XMLNAME-2027-EMEA-Future-Leaders-Spring-Insight-Programme_45529"
+  },
+  "simplytk:f4ea9b1a-cc20-4306-8b86-64e49d087add": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Deutsche Bank",
+   "deadline": "8 Nov",
+   "first_seen": {
+    "simplytk": "2026-11-02T21:30:46Z"
+   },
+   "first_source": "simplytk",
+   "ids": {
+    "simplytk": [
+     "f4ea9b1a-cc20-4306-8b86-64e49d087add"
+    ]
+   },
+   "lag": {
+    "simplytk": "21 hours"
+   },
+   "nc": "deutsche bank",
+   "note": "",
+   "title": "Spring into Banking Programme 2027 - Investment Banking & Capital Markets",
+   "tk": [
+    "banking",
+    "capital",
+    "into",
+    "investment",
+    "markets"
+   ],
+   "url": "https://db.recsolu.com/jobs/1aq_EjMUnnCALoWjqq-y5A"
   },
   "trackr:10aippe44p": {
    "alerted": true,
@@ -1969,7 +2056,7 @@
   "simplytk": {
    "fail_alerted": false,
    "fails": 0,
-   "last_count": 48,
+   "last_count": 50,
    "seeded": true
   },
   "trackr": {
