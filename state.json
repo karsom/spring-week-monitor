@@ -2055,13 +2055,13 @@
  "sources": {
   "simplytk": {
    "fail_alerted": false,
-   "fails": 0,
+   "fails": 1,
    "last_count": 50,
    "seeded": true
   },
   "trackr": {
    "fail_alerted": false,
-   "fails": 0,
+   "fails": 1,
    "last_count": 43,
    "seeded": true
   }
