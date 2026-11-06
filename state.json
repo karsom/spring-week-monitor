@@ -134,12 +134,16 @@
    "company": "Deutsche Bank",
    "deadline": "8 Nov",
    "first_seen": {
-    "simplytk": "2026-11-02T21:30:46Z"
+    "simplytk": "2026-11-02T21:30:46Z",
+    "trackr": "2026-11-06T13:30:49Z"
    },
    "first_source": "simplytk",
    "ids": {
     "simplytk": [
      "21f04bb0-5e0d-47b1-8a12-266d9f3295dd"
+    ],
+    "trackr": [
+     "hnck3ezgua"
     ]
    },
    "lag": {
@@ -496,6 +500,33 @@
    ],
    "url": "https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/user-598163/xf-1181ef381c7b/candidate/so/pm/1/pl/1/opp/1477-2027-Women-s-Immersion-Programme-Global-Markets-Investment-Banking-London/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
   },
+  "trackr:4vf3kxd8tk": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Morgan Stanley",
+   "deadline": "21 Mar",
+   "first_seen": {
+    "trackr": "2026-11-06T13:30:49Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "trackr": [
+     "4vf3kxd8tk"
+    ]
+   },
+   "lag": {},
+   "nc": "morgan stanley",
+   "note": "Rolling",
+   "title": "2027 Spring Insight: Finance, Risk & Business Services (Glasgow)",
+   "tk": [
+    "business",
+    "finance",
+    "glasgow",
+    "risk",
+    "services"
+   ],
+   "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/user-5764832/candidate/so/pm/1/pl/2/opp/22388-2027-Spring-Insight-Careers-Across-Finance-Risk-Business-Services-Glasgow/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
   "trackr:5nft0bdspe": {
    "alerted": true,
    "attempts": 0,
@@ -736,7 +767,7 @@
    "alerted": true,
    "attempts": 0,
    "company": "Morgan Stanley",
-   "deadline": "",
+   "deadline": "24 Mar",
    "first_seen": {
     "simplytk": "2026-10-22T13:10:34Z",
     "trackr": "2026-10-22T13:10:34Z"
@@ -943,6 +974,31 @@
     "securities"
    ],
    "url": "https://www.citadelsecurities.com/careers/programs-and-events/discover-citadel-securities/emea-apply/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
+  "trackr:hevibqy8on": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "P&G",
+   "deadline": "15 Jan",
+   "first_seen": {
+    "trackr": "2026-11-06T13:30:49Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "trackr": [
+     "hevibqy8on"
+    ]
+   },
+   "lag": {},
+   "nc": "p g",
+   "note": "Rolling",
+   "title": "Commercial Internship Week 2027 (North)",
+   "tk": [
+    "commercial",
+    "internship",
+    "north"
+   ],
+   "url": "https://pg.wd5.myworkdayjobs.com/en-GB/1000/job/Harrogate/Commercial-Internship-Week-2027--North--Event_R000162326?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr"
   },
   "trackr:hkoedbx470": {
    "alerted": true,
@@ -1211,6 +1267,30 @@
     "market"
    ],
    "url": "https://amplifyme.com/for-learners/finance-accelerator-free-experience"
+  },
+  "trackr:mcvvxyc2c7": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Deutsche Bank",
+   "deadline": "29 Nov",
+   "first_seen": {
+    "trackr": "2026-11-06T13:30:49Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "trackr": [
+     "mcvvxyc2c7"
+    ]
+   },
+   "lag": {},
+   "nc": "deutsche bank",
+   "note": "Rolling",
+   "title": "Spring Into Banking Programme 2027",
+   "tk": [
+    "banking",
+    "into"
+   ],
+   "url": "https://careers.db.com/students-graduates/Search-Programmes/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027#/graduate/results/?location=71&division=152"
   },
   "trackr:mou6225sb0": {
    "alerted": true,
@@ -1841,6 +1921,27 @@
    ],
    "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/1934-2027-Investment-Banking-Spring-Week-Programme-London/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
   },
+  "trackr:ugpzsdj1ey": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "HSBC",
+   "deadline": "20 Nov",
+   "first_seen": {
+    "trackr": "2026-11-06T13:30:49Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "trackr": [
+     "ugpzsdj1ey"
+    ]
+   },
+   "lag": {},
+   "nc": "hsbc",
+   "note": "Rolling",
+   "title": "2027 Spring Insight Programme",
+   "tk": [],
+   "url": "https://apply.careers.hsbc.com/emergingtalent/job/London-Corporate-and-Institutional-Banking-Spring-Insight-Programme-E14-5HQ/1376330157/?feedId=434057&utm_source=Trackr&utm_campaign=UK_Finance_2027&utm_medium=tracker"
+  },
   "trackr:wa26gblfe1": {
    "alerted": true,
    "attempts": 0,
@@ -2062,7 +2163,7 @@
   "trackr": {
    "fail_alerted": false,
    "fails": 0,
-   "last_count": 42,
+   "last_count": 47,
    "seeded": true
   }
  },
