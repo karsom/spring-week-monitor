@@ -42,6 +42,12 @@ Run **one or the other, not both**, or you'll get duplicate pushes.
    records everything currently open and sends "Monitor is live". After that, each new opening
    is one push. (Enable the workflow if GitHub shows it as disabled.)
 
+**Real 30-minute cadence:** GitHub's own cron is best-effort and in practice fires only every few
+hours. The reliable trigger is an external cron (cron-job.org) calling the `workflow_dispatch`
+API every 30 minutes with a GitHub token. `watchdog.yml` pushes a "Monitor stalled" alert if no
+run has started for 2 hours (e.g. that token expired). Test it: Actions -> *Monitor watchdog* ->
+Run workflow with `max_age_minutes` = 0.
+
 ## Setup B: always-on machine (needed for a reliable ~10-minute target)
 
 A Raspberry Pi, an old laptop left on, or a small VPS. Nothing needs to be on GitHub at all.
@@ -72,7 +78,7 @@ If you previously set up Option A, disable that workflow (Actions tab -> the wor
 |---|---|---|
 | `NTFY_TOPIC` | required | Your secret topic |
 | `SIMPLYTK_URL` | `…/internship-tracker?programme=spring_week` | All UK spring weeks, every sector and year group. Your original page used `degree=first_year`, which hid Evercore, Rothschild and Standard Chartered, so it's not the default. To restore it, set this to your exact original URL. |
-| `SIMPLYTK_MAX_PAGES` | 2 | Newest pages read per check (25 rows each). New openings land on page 1, so 2 is plenty. |
+| `SIMPLYTK_MAX_PAGES` | 5 | Pages read per check (25 rows each). The spring-week list is 3 pages today; reading stops at the first empty page, so 5 covers the whole list. |
 | `SIMPLYTK_TAGS` | `Spring week` | Which SimplyTK types count; empty string = everything |
 | `EXCLUDE_REGEX` | none | Skip openings whose title matches, e.g. `women|black heritage` |
 | `FAIL_ALERT_AFTER` | 3 | Failed checks in a row before a "monitor broken" push |

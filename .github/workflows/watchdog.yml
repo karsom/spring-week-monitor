@@ -1,0 +1,36 @@
+name: Monitor watchdog
+
+# Pushes an alert if the monitor workflow has not started a run for MAX_AGE_MIN minutes
+# (e.g. the cron-job.org trigger died or its GitHub token expired). GitHub's own cron is
+# slow and best-effort, so this runs every 3 hours (~240 billed min/month).
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+    inputs:
+      max_age_minutes:
+        description: "Alert if the last monitor run is older than this (0 = force a test alert)"
+        default: "120"
+
+permissions:
+  actions: read
+
+jobs:
+  watchdog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Check last monitor run
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          MAX_AGE_MIN: ${{ github.event.inputs.max_age_minutes || '120' }}
+        run: |
+          last=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/monitor.yml/runs?per_page=1" --jq '.workflow_runs[0].created_at')
+          age=$(( ( $(date +%s) - $(date -d "$last" +%s) ) / 60 ))
+          echo "last monitor run: $last ($age min ago, limit $MAX_AGE_MIN)"
+          if [ "$age" -ge "$MAX_AGE_MIN" ]; then
+            curl -fsS -H "Title: Monitor stalled" -H "Priority: 4" -H "Tags: warning" \
+              -d "No spring-week check has started for $age min. Check the cron-job.org trigger and its GitHub token." \
+              "https://ntfy.sh/$NTFY_TOPIC"
+          fi

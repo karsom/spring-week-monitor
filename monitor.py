@@ -21,7 +21,7 @@ Environment
   NTFY_TOKEN    only if your topic is access-controlled
   TRACKR_URL, SIMPLYTK_URL        override the feeds
   SIMPLYTK_TAGS                   comma list, default "Spring week" ("" = all types)
-  SIMPLYTK_MAX_PAGES              newest pages to read per check (default 2 = 50 openings)
+  SIMPLYTK_MAX_PAGES              newest pages to read per check (default 5; stops at the first empty page)
   EXCLUDE_REGEX                   skip openings whose title matches (default: none)
   FAIL_ALERT_AFTER                runs in a row before a "monitor broken" push (default 3)
 """
@@ -51,7 +51,7 @@ TRACKR_URL = os.getenv(
 # (Evercore, Rothschild and Standard Chartered all vanished). The list is sorted newest-first,
 # so a brand-new opening always lands on page 1; we only read SIMPLYTK_MAX_PAGES pages.
 SIMPLYTK_URL = os.getenv("SIMPLYTK_URL", "https://simplytk.com/internship-tracker?programme=spring_week")
-SIMPLYTK_MAX_PAGES = int(os.getenv("SIMPLYTK_MAX_PAGES", "2"))
+SIMPLYTK_MAX_PAGES = int(os.getenv("SIMPLYTK_MAX_PAGES", "5"))  # spring-week list is 3 pages today; stops at the first empty page
 NTFY_SERVER = os.getenv("NTFY_SERVER", "https://ntfy.sh").rstrip("/")
 NTFY_TOPIC = os.getenv("NTFY_TOPIC", "").strip()
 NTFY_TOKEN = os.getenv("NTFY_TOKEN", "").strip()
@@ -395,7 +395,7 @@ def run_once(state: dict, fetchers: dict, send, now: datetime, log=print) -> int
         if e.get("alerted") or e.get("attempts", 0) >= MAX_SEND_ATTEMPTS:
             continue
         try:
-            send(f"New spring week: {e['company']}", build_message(e), e.get("url") or None, 5, ["bell"])
+            send(f"New spring week: {e['company']}", build_message(e), e.get("url") or None, 4, ["bell"])
             e["alerted"] = True
             sent += 1
         except Exception as exc:  # noqa: BLE001
