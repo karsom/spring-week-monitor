@@ -162,6 +162,35 @@
    ],
    "url": "https://db.recsolu.com/jobs/IJT6My4UBySP8jDc1DmeQw"
   },
+  "simplytk:230cbcb3-84ca-4945-aa70-22b8969589ad": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Deloitte UK",
+   "deadline": "13 Nov",
+   "first_seen": {
+    "simplytk": "2026-11-09T15:01:01Z"
+   },
+   "first_source": "simplytk",
+   "ids": {
+    "simplytk": [
+     "230cbcb3-84ca-4945-aa70-22b8969589ad"
+    ]
+   },
+   "lag": {
+    "simplytk": "15 hours"
+   },
+   "nc": "deloitte uk",
+   "note": "",
+   "title": "Spring into Deloitte: Finance (Inspiring Women)",
+   "tk": [
+    "deloitte",
+    "finance",
+    "inspiring",
+    "into",
+    "women"
+   ],
+   "url": "https://apply.deloitte.co.uk/UKEarlyCareers/JobDetail/Spring-into-Deloitte-Finance-Inspiring-Women/25354"
+  },
   "simplytk:6ed4a34e-a295-47b1-8999-ce57feb90f06": {
    "alerted": true,
    "attempts": 0,
@@ -237,6 +266,33 @@
     "technology"
    ],
    "url": "https://ukstudents.ey.com/?jobs=%26program%5B%5D%3D73%26business-area%5B%5D%3D90&paged=0"
+  },
+  "simplytk:90af8276-aece-4c37-adc4-238d8af3d4e1": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Deloitte UK",
+   "deadline": "13 Nov",
+   "first_seen": {
+    "simplytk": "2026-11-09T15:01:01Z"
+   },
+   "first_source": "simplytk",
+   "ids": {
+    "simplytk": [
+     "90af8276-aece-4c37-adc4-238d8af3d4e1"
+    ]
+   },
+   "lag": {
+    "simplytk": "15 hours"
+   },
+   "nc": "deloitte uk",
+   "note": "",
+   "title": "Spring into Deloitte: Advisory",
+   "tk": [
+    "advisory",
+    "deloitte",
+    "into"
+   ],
+   "url": "https://apply.deloitte.co.uk/UKEarlyCareers/JobDetail/Spring-into-Deloitte-Advisory/25353"
   },
   "simplytk:9bbcb465-8c53-4d5d-aeb3-1b3697def970": {
    "alerted": true,
@@ -2170,7 +2226,7 @@
   "simplytk": {
    "fail_alerted": false,
    "fails": 0,
-   "last_count": 51,
+   "last_count": 53,
    "seeded": true
   },
   "trackr": {
