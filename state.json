@@ -168,12 +168,16 @@
    "company": "Deloitte UK",
    "deadline": "13 Nov",
    "first_seen": {
-    "simplytk": "2026-11-09T15:01:01Z"
+    "simplytk": "2026-11-09T15:01:01Z",
+    "trackr": "2026-11-11T14:30:53Z"
    },
    "first_source": "simplytk",
    "ids": {
     "simplytk": [
      "230cbcb3-84ca-4945-aa70-22b8969589ad"
+    ],
+    "trackr": [
+     "duhqbdk1pp"
     ]
    },
    "lag": {
@@ -273,12 +277,16 @@
    "company": "Deloitte UK",
    "deadline": "13 Nov",
    "first_seen": {
-    "simplytk": "2026-11-09T15:01:01Z"
+    "simplytk": "2026-11-09T15:01:01Z",
+    "trackr": "2026-11-11T14:30:53Z"
    },
    "first_source": "simplytk",
    "ids": {
     "simplytk": [
      "90af8276-aece-4c37-adc4-238d8af3d4e1"
+    ],
+    "trackr": [
+     "wqgjka7t5w"
     ]
    },
    "lag": {
@@ -492,6 +500,31 @@
     "women"
    ],
    "url": "https://ukstudents.ey.com/?jobs=%26program%5B%5D%3D73%26sub-business-area%5B%5D%3D319&paged=0&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
+  "trackr:3c32n2t5m6": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Scotiabank",
+   "deadline": "",
+   "first_seen": {
+    "trackr": "2026-11-11T14:30:53Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "trackr": [
+     "3c32n2t5m6"
+    ]
+   },
+   "lag": {},
+   "nc": "scotiabank",
+   "note": "Rolling",
+   "title": "2027 UK Finance Summer Internship",
+   "tk": [
+    "finance",
+    "internship",
+    "summer"
+   ],
+   "url": "https://jobs.scotiabank.com/job/London-%28UK%29-2027-UK-Finance-Summer-Internship-ENG/607843717/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
   },
   "trackr:3iaj1f7jjo": {
    "alerted": true,
@@ -769,6 +802,33 @@
    "tk": [],
    "url": "https://recruitment.macquarie.com/en_US/careers/JobDetail?jobId=24250&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
   },
+  "trackr:b448vixj1a": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Scotiabank",
+   "deadline": "",
+   "first_seen": {
+    "trackr": "2026-11-11T14:30:53Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "trackr": [
+     "b448vixj1a"
+    ]
+   },
+   "lag": {},
+   "nc": "scotiabank",
+   "note": "Rolling",
+   "title": "2027 UK Global Transaction Banking Summer Internship",
+   "tk": [
+    "banking",
+    "global",
+    "internship",
+    "summer",
+    "transaction"
+   ],
+   "url": "https://jobs.scotiabank.com/job/London-%28UK%29-2027-UK-Global-Transaction-Banking-Summer-Internship-ENG/607844517/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
   "trackr:bwo0sfbc68": {
    "alerted": true,
    "attempts": 0,
@@ -1035,6 +1095,31 @@
     "securities"
    ],
    "url": "https://www.citadelsecurities.com/careers/programs-and-events/discover-citadel-securities/emea-apply/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
+  "trackr:h9lx21t7fd": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Scotiabank",
+   "deadline": "",
+   "first_seen": {
+    "trackr": "2026-11-11T14:30:53Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "trackr": [
+     "h9lx21t7fd"
+    ]
+   },
+   "lag": {},
+   "nc": "scotiabank",
+   "note": "Rolling",
+   "title": "2027 UK Audit Summer Internship",
+   "tk": [
+    "audit",
+    "internship",
+    "summer"
+   ],
+   "url": "https://jobs.scotiabank.com/job/London-%28UK%29-2027-UK-Audit-Summer-Internship-ENG/607844617/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
   },
   "trackr:hevibqy8on": {
    "alerted": true,
@@ -1808,6 +1893,30 @@
    ],
    "url": "https://jobs.scotiabank.com/job/London-%28UK%29-2027-UK-UpLIFTED-Women-In-Finance-Development-Programme-ENG/607127217/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
   },
+  "trackr:rptns9082c": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "HSBC",
+   "deadline": "2 Dec",
+   "first_seen": {
+    "trackr": "2026-11-11T14:30:53Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "trackr": [
+     "rptns9082c"
+    ]
+   },
+   "lag": {},
+   "nc": "hsbc",
+   "note": "Rolling · Eligibility: Women",
+   "title": "Women in Banking - Insight Programme",
+   "tk": [
+    "banking",
+    "women"
+   ],
+   "url": "https://apply.careers.hsbc.com/emergingtalent/job/Birmingham-Women-in-Banking-Insight-Programme-B1-1HQ/1376880057/?feedId=434057&utm_source=Trackr&utm_campaign=UK_Finance_2027&utm_medium=tracker"
+  },
   "trackr:rzqmz1a0ui": {
    "alerted": true,
    "attempts": 0,
@@ -1958,6 +2067,31 @@
    ],
    "url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=wVsTnFuMOke0zjQMrZqPi8sxwioP9yNPq8C9XAxuUwtUMDk5QVFUWEdXUkM3QzM0NFJJNVEzS1VCUC4u&utm_source=Trackr&utm_medium=tracker&utm_content=ap_y3q43skhdv&utm_campaign=UK_Finance_2027"
   },
+  "trackr:u4fjarbbww": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Scotiabank",
+   "deadline": "",
+   "first_seen": {
+    "trackr": "2026-11-11T14:30:53Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "trackr": [
+     "u4fjarbbww"
+    ]
+   },
+   "lag": {},
+   "nc": "scotiabank",
+   "note": "Rolling",
+   "title": "2027 UK Treasury Summer Internship",
+   "tk": [
+    "internship",
+    "summer",
+    "treasury"
+   ],
+   "url": "https://jobs.scotiabank.com/job/London-%28UK%29-2027-UK-Treasury-Summer-Internship-ENG/607844217/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
   "trackr:u8dijnxovp": {
    "alerted": true,
    "attempts": 0,
@@ -2100,6 +2234,33 @@
    ],
    "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&partnerid=25008&siteid=5131&PageType=JobDetails&jobid=351789"
   },
+  "trackr:x4lauhf8pn": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Scotiabank",
+   "deadline": "",
+   "first_seen": {
+    "trackr": "2026-11-11T14:30:53Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "trackr": [
+     "x4lauhf8pn"
+    ]
+   },
+   "lag": {},
+   "nc": "scotiabank",
+   "note": "Rolling",
+   "title": "2027 UK Business Risk Management Summer Internship",
+   "tk": [
+    "business",
+    "internship",
+    "management",
+    "risk",
+    "summer"
+   ],
+   "url": "https://jobs.scotiabank.com/job/London-%28UK%29-2027-UK-Business-Risk-Management-Summer-Internship-ENG/607844117/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
   "trackr:xsreg3ki3s": {
    "alerted": true,
    "attempts": 0,
@@ -2232,7 +2393,7 @@
   "trackr": {
    "fail_alerted": false,
    "fails": 0,
-   "last_count": 44,
+   "last_count": 49,
    "seeded": true
   }
  },
