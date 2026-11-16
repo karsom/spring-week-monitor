@@ -1034,6 +1034,52 @@
    "tk": [],
    "url": "https://jobs.smartrecruiters.com/Wiser/744000153422919-spring-insight-2027-evercore?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&trid=Trackr&dcr_ci=Trackr"
   },
+  "trackr:gc3t7cws1y": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Fidelity International",
+   "deadline": "",
+   "first_seen": {
+    "trackr": "2026-11-16T14:30:47Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "trackr": [
+     "gc3t7cws1y"
+    ]
+   },
+   "lag": {},
+   "nc": "fidelity international",
+   "note": "Rolling",
+   "title": "2027 Spring Insight Programme",
+   "tk": [],
+   "url": "https://fidelityinternational.tal.net/vx/lang-en-GB/mobile-0/brand-5/candidate/so/pm/1/pl/1/opp/1451-2027-Spring-Insight-Programme-London-UK/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
+  "trackr:gfn71n7ya6": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Fidelity International",
+   "deadline": "",
+   "first_seen": {
+    "trackr": "2026-11-16T14:30:47Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "trackr": [
+     "gfn71n7ya6"
+    ]
+   },
+   "lag": {},
+   "nc": "fidelity international",
+   "note": "Rolling",
+   "title": "2027 Women in Investment Management Spring Insight Programme ",
+   "tk": [
+    "investment",
+    "management",
+    "women"
+   ],
+   "url": "https://fidelityinternational.tal.net/vx/lang-en-GB/mobile-0/brand-5/candidate/so/pm/1/pl/1/opp/1452-2027-Women-in-Investment-Management-Spring-Insight-Programme-London-UK/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
   "trackr:gsis0vcbcc": {
    "alerted": true,
    "attempts": 0,
@@ -1149,6 +1195,32 @@
     "north"
    ],
    "url": "https://pg.wd5.myworkdayjobs.com/en-GB/1000/job/Harrogate/Commercial-Internship-Week-2027--North--Event_R000162326?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr"
+  },
+  "trackr:hkmxv6n33r": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "PA Consulting",
+   "deadline": "",
+   "first_seen": {
+    "trackr": "2026-11-16T14:30:47Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "trackr": [
+     "hkmxv6n33r"
+    ]
+   },
+   "lag": {},
+   "nc": "pa consulting",
+   "note": "Rolling · Eligibility: Women",
+   "title": "2027 PA Futures - Women in Consulting",
+   "tk": [
+    "consulting",
+    "futures",
+    "pa",
+    "women"
+   ],
+   "url": "https://jobs.smartrecruiters.com/PAConsulting/744000161775508-2027-pa-futures-women-in-consulting-london?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&trid=Trackr&dcr_ci=Trackr"
   },
   "trackr:hkoedbx470": {
    "alerted": true,
@@ -2393,7 +2465,7 @@
   "trackr": {
    "fail_alerted": false,
    "fails": 0,
-   "last_count": 47,
+   "last_count": 48,
    "seeded": true
   }
  },
