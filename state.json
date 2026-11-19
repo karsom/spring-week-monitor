@@ -302,6 +302,27 @@
    ],
    "url": "https://apply.deloitte.co.uk/UKEarlyCareers/JobDetail/Spring-into-Deloitte-Advisory/25353"
   },
+  "simplytk:91cd597b-bd0d-4f1c-a91d-f0b8869ea3fe": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "D.E. Shaw",
+   "deadline": "",
+   "first_seen": {
+    "simplytk": "2026-11-19T01:00:58Z"
+   },
+   "first_source": "simplytk",
+   "ids": {
+    "simplytk": [
+     "91cd597b-bd0d-4f1c-a91d-f0b8869ea3fe"
+    ]
+   },
+   "lag": {},
+   "nc": "de shaw",
+   "note": "",
+   "title": "London Insight Programme 2027",
+   "tk": [],
+   "url": "https://apply.deshaw.com/programs/Adv/IP27/InsightProgram2027"
+  },
   "simplytk:9bbcb465-8c53-4d5d-aeb3-1b3697def970": {
    "alerted": true,
    "attempts": 0,
@@ -2459,7 +2480,7 @@
   "simplytk": {
    "fail_alerted": false,
    "fails": 0,
-   "last_count": 20,
+   "last_count": 21,
    "seeded": true
   },
   "trackr": {
