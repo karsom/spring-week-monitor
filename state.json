@@ -306,14 +306,18 @@
    "alerted": true,
    "attempts": 0,
    "company": "D.E. Shaw",
-   "deadline": "",
+   "deadline": "4 Jan",
    "first_seen": {
-    "simplytk": "2026-11-19T01:00:58Z"
+    "simplytk": "2026-11-19T01:00:58Z",
+    "trackr": "2026-11-21T14:30:47Z"
    },
    "first_source": "simplytk",
    "ids": {
     "simplytk": [
      "91cd597b-bd0d-4f1c-a91d-f0b8869ea3fe"
+    ],
+    "trackr": [
+     "bs46tqc01y"
     ]
    },
    "lag": {},
@@ -995,6 +999,33 @@
    ],
    "url": "https://jobs.ca-cib.com/job/job-2027-summer-internship-risk-department_116700.aspx?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
   },
+  "trackr:ea1ueewuzr": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Bank of America",
+   "deadline": "6 Dec",
+   "first_seen": {
+    "trackr": "2026-11-21T14:30:47Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "trackr": [
+     "ea1ueewuzr"
+    ]
+   },
+   "lag": {},
+   "nc": "bank of america",
+   "note": "Rolling",
+   "title": "2027 Spring Insight – Global Payments Solutions & Enterprise Credit",
+   "tk": [
+    "credit",
+    "enterprise",
+    "global",
+    "payments",
+    "solutions"
+   ],
+   "url": "https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/so/pm/1/pl/1/opp/15298-2027-Spring-Insight-Global-Payments-Solutions-Enterprise-Credit-London/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
   "trackr:elwcpv8g95": {
    "alerted": true,
    "attempts": 0,
@@ -1217,6 +1248,32 @@
    ],
    "url": "https://pg.wd5.myworkdayjobs.com/en-GB/1000/job/Harrogate/Commercial-Internship-Week-2027--North--Event_R000162326?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr"
   },
+  "trackr:hh9xcx75g9": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Bank of America",
+   "deadline": "6 Dec",
+   "first_seen": {
+    "trackr": "2026-11-21T14:30:47Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "trackr": [
+     "hh9xcx75g9"
+    ]
+   },
+   "lag": {},
+   "nc": "bank of america",
+   "note": "Rolling",
+   "title": "2027 Spring Insight - Operations, Technology & Finance (Chester)",
+   "tk": [
+    "chester",
+    "finance",
+    "operations",
+    "technology"
+   ],
+   "url": "https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/so/pm/1/pl/1/opp/15299-2027-Spring-Insight-Operations-Technology-Finance-Chester/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
   "trackr:hkmxv6n33r": {
    "alerted": true,
    "attempts": 0,
@@ -1338,6 +1395,32 @@
    ],
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210795468/?utm_medium=tracker&utm_source=Trackr&utm_campaign=UK_Finance_2027&iis=Trackr&sType=Trackr"
   },
+  "trackr:j7om55n2re": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Bank of America",
+   "deadline": "6 Dec",
+   "first_seen": {
+    "trackr": "2026-11-21T14:30:47Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "trackr": [
+     "j7om55n2re"
+    ]
+   },
+   "lag": {},
+   "nc": "bank of america",
+   "note": "Rolling",
+   "title": "2027 Spring Insight – Global Corporate & Investment Banking",
+   "tk": [
+    "banking",
+    "corporate",
+    "global",
+    "investment"
+   ],
+   "url": "https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/so/pm/1/pl/1/opp/15294-2027-Spring-Insight-Global-Corporate-Investment-Banking-London/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
   "trackr:jo4ayb4gi7": {
    "alerted": true,
    "attempts": 0,
@@ -1456,6 +1539,30 @@
     "global"
    ],
    "url": "https://bwelcome.hr.bnpparibas/en_US/externalcareers/JobDetails?jobId=112595&source=Trackr&site=group.bnpparibas&campaignReal=0&src=Trackr&offerID=UKECGBSpring01&entityID=94&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
+  "trackr:li06lij8u1": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Five Rings",
+   "deadline": "21 Jan",
+   "first_seen": {
+    "trackr": "2026-11-21T14:30:47Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "trackr": [
+     "li06lij8u1"
+    ]
+   },
+   "lag": {},
+   "nc": "five rings",
+   "note": "Rolling",
+   "title": "QT Connect 2027",
+   "tk": [
+    "connect",
+    "qt"
+   ],
+   "url": "https://job-boards.greenhouse.io/fiveringsllc/jobs/5473153008?gh_src=Trackr&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
   },
   "trackr:lurhz8hp3k": {
    "alerted": true,
@@ -1721,6 +1828,30 @@
     "markets"
    ],
    "url": "https://bwelcome.hr.bnpparibas/en_US/externalcareers/JobDetails?jobId=112930&source=Trackr&site=group.bnpparibas&campaignReal=0&src=Trackr&offerID=UKECGMSpring01&entityID=94&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
+  "trackr:p4aekzayl1": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Bank of America",
+   "deadline": "6 Dec",
+   "first_seen": {
+    "trackr": "2026-11-21T14:30:47Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "trackr": [
+     "p4aekzayl1"
+    ]
+   },
+   "lag": {},
+   "nc": "bank of america",
+   "note": "Rolling",
+   "title": "2027 Spring Insight - Global Markets",
+   "tk": [
+    "global",
+    "markets"
+   ],
+   "url": "https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/so/pm/1/pl/1/opp/15295-2027-Spring-Insight-Global-Markets-London/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
   },
   "trackr:pdvjumsh4k": {
    "alerted": true,
@@ -2486,7 +2617,7 @@
   "trackr": {
    "fail_alerted": false,
    "fails": 0,
-   "last_count": 45,
+   "last_count": 51,
    "seeded": true
   }
  },
