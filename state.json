@@ -646,6 +646,30 @@
    ],
    "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/user-5764832/candidate/so/pm/1/pl/2/opp/22388-2027-Spring-Insight-Careers-Across-Finance-Risk-Business-Services-Glasgow/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
   },
+  "trackr:5h1pssmfuf": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Bending Spoons",
+   "deadline": "15 Dec",
+   "first_seen": {
+    "trackr": "2026-11-26T15:30:50Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "trackr": [
+     "5h1pssmfuf"
+    ]
+   },
+   "lag": {},
+   "nc": "bending spoons",
+   "note": "Rolling",
+   "title": "First Venture",
+   "tk": [
+    "first",
+    "venture"
+   ],
+   "url": "https://firstventure.bendingspoons.com/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
   "trackr:5nft0bdspe": {
    "alerted": true,
    "attempts": 0,
@@ -1618,6 +1642,30 @@
    ],
    "url": "https://amplifyme.com/for-learners/finance-accelerator-free-experience"
   },
+  "trackr:maac6syegw": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "First Wealth",
+   "deadline": "",
+   "first_seen": {
+    "trackr": "2026-11-26T15:30:50Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "trackr": [
+     "maac6syegw"
+    ]
+   },
+   "lag": {},
+   "nc": "first wealth",
+   "note": "",
+   "title": "Summer Internship 2027",
+   "tk": [
+    "internship",
+    "summer"
+   ],
+   "url": "https://app.the-trackr.com/job/1a984cd8-03f7-47a5-8eba-e8f172e0f37b?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
   "trackr:mcvvxyc2c7": {
    "alerted": true,
    "attempts": 0,
@@ -1751,6 +1799,34 @@
     "summer"
    ],
    "url": "https://jobs.ca-cib.com/job/job-2027-summer-internship-coverage_116693.aspx?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
+  "trackr:ofsc5sf9sj": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Citadel",
+   "deadline": "29 Jan",
+   "first_seen": {
+    "trackr": "2026-11-26T15:30:50Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "trackr": [
+     "ofsc5sf9sj"
+    ]
+   },
+   "lag": {},
+   "nc": "citadel",
+   "note": "",
+   "title": "Fixed Income and Macro Central Bank Challenge",
+   "tk": [
+    "bank",
+    "central",
+    "challenge",
+    "fixed",
+    "income",
+    "macro"
+   ],
+   "url": "https://www.citadel.com/careers/programs-and-events/the-fixed-income-macro-central-bank-challenge/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
   },
   "trackr:om9uj7jbkl": {
    "alerted": true,
@@ -2617,7 +2693,7 @@
   "trackr": {
    "fail_alerted": false,
    "fails": 0,
-   "last_count": 51,
+   "last_count": 44,
    "seeded": true
   }
  },
