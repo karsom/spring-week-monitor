@@ -404,6 +404,29 @@
    ],
    "url": "https://careers.sig.com/jobs/11203?lang=en-us"
   },
+  "simplytk:af1bcd3c-ecec-43d8-bb85-58b8dcd4d9e0": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Piper Sandler",
+   "deadline": "",
+   "first_seen": {
+    "simplytk": "2026-12-01T00:30:48Z"
+   },
+   "first_source": "simplytk",
+   "ids": {
+    "simplytk": [
+     "af1bcd3c-ecec-43d8-bb85-58b8dcd4d9e0"
+    ]
+   },
+   "lag": {},
+   "nc": "piper sandler",
+   "note": "",
+   "title": "2027 U.K Spring Week - London Office",
+   "tk": [
+    "office"
+   ],
+   "url": "https://pipersandler.wd501.myworkdayjobs.com/en-US/Piper_Sandler_Careers/job/London/XMLNAME-2027-UK-Spring-Week---London-Office_R-100814"
+  },
   "simplytk:cce15881-362e-4123-9984-98ba4afd3525": {
    "alerted": true,
    "attempts": 0,
@@ -2711,7 +2734,7 @@
   "simplytk": {
    "fail_alerted": false,
    "fails": 0,
-   "last_count": 15,
+   "last_count": 16,
    "seeded": true
   },
   "trackr": {
