@@ -2757,8 +2757,8 @@
  },
  "sources": {
   "simplytk": {
-   "fail_alerted": false,
-   "fails": 2,
+   "fail_alerted": true,
+   "fails": 3,
    "last_count": 15,
    "seeded": true
   },
