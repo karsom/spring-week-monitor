@@ -2758,14 +2758,14 @@
  "sources": {
   "simplytk": {
    "fail_alerted": true,
-   "fails": 47,
+   "fails": 48,
    "last_count": 15,
    "seeded": true
   },
   "trackr": {
    "fail_alerted": false,
    "fails": 0,
-   "last_count": 35,
+   "last_count": 33,
    "seeded": true
   }
  },
