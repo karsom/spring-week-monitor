@@ -2633,6 +2633,30 @@
    ],
    "url": "https://jobs.scotiabank.com/job/London-%28UK%29-2027-UK-Business-Risk-Management-Summer-Internship-ENG/607844117/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
   },
+  "trackr:xmllaq67ad": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "BDO Global",
+   "deadline": "14 Jan",
+   "first_seen": {
+    "trackr": "2026-12-06T16:00:51Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "trackr": [
+     "xmllaq67ad"
+    ]
+   },
+   "lag": {},
+   "nc": "bdo global",
+   "note": "Rolling",
+   "title": "Explore BDO Insight Programme",
+   "tk": [
+    "bdo",
+    "explore"
+   ],
+   "url": "https://bdouk.wd3.myworkdayjobs.com/BDO_Early_in_Career/job/London/Explore-BDO-Insight-Programme_R21820?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr"
+  },
   "trackr:xsreg3ki3s": {
    "alerted": true,
    "attempts": 0,
@@ -2758,14 +2782,14 @@
  "sources": {
   "simplytk": {
    "fail_alerted": true,
-   "fails": 132,
+   "fails": 133,
    "last_count": 15,
    "seeded": true
   },
   "trackr": {
    "fail_alerted": false,
    "fails": 0,
-   "last_count": 33,
+   "last_count": 34,
    "seeded": true
   }
  },
