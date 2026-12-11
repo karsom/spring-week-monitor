@@ -929,6 +929,30 @@
    ],
    "url": "https://jobs.scotiabank.com/job/London-%28UK%29-2027-UK-Global-Transaction-Banking-Summer-Internship-ENG/607844517/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
   },
+  "trackr:b580ln7q0a": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Capula Investment Management",
+   "deadline": "29 Jan",
+   "first_seen": {
+    "trackr": "2026-12-11T16:30:50Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "trackr": [
+     "b580ln7q0a"
+    ]
+   },
+   "lag": {},
+   "nc": "capula investment management",
+   "note": "Rolling",
+   "title": "Discover Capula - London",
+   "tk": [
+    "capula",
+    "discover"
+   ],
+   "url": "https://apply.workable.com/capula-investment-management-ltd/j/67C15133C9/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
   "trackr:bwo0sfbc68": {
    "alerted": true,
    "attempts": 0,
@@ -1013,6 +1037,31 @@
     "operations"
    ],
    "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/2/opp/22398-2027-Spring-Insight-Operations-Glasgow/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
+  "trackr:ctex32t862": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Knight Frank",
+   "deadline": "18 Jan",
+   "first_seen": {
+    "trackr": "2026-12-11T16:30:50Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "trackr": [
+     "ctex32t862"
+    ]
+   },
+   "lag": {},
+   "nc": "knight frank",
+   "note": "Rolling",
+   "title": "Opening Doors to Property",
+   "tk": [
+    "doors",
+    "opening",
+    "property"
+   ],
+   "url": "https://knightfrankearlycareers.com/jobs/opening-doors-to-property/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
   },
   "trackr:d3ctigtyse": {
    "alerted": true,
@@ -1819,6 +1868,32 @@
     "seo"
    ],
    "url": "https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/user-598163/xf-1181ef381c7b/candidate/so/pm/1/pl/1/opp/1476-2027-Explore-Nomura-SEO-Programme-London/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
+  "trackr:o2p52ah9pt": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Houlihan Lokey",
+   "deadline": "3 Jan",
+   "first_seen": {
+    "trackr": "2026-12-11T16:30:50Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "trackr": [
+     "o2p52ah9pt"
+    ]
+   },
+   "lag": {},
+   "nc": "houlihan lokey",
+   "note": "Eligibility: Black Heritage",
+   "title": "2027 Black Heritage M&A Insight Day",
+   "tk": [
+    "black",
+    "day",
+    "heritage",
+    "m"
+   ],
+   "url": "https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/London-UK/XMLNAME-2027-Black-Heritage-M-A-Insight-Day_R3837?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr"
   },
   "trackr:octn4iol9t": {
    "alerted": true,
@@ -2782,14 +2857,14 @@
  "sources": {
   "simplytk": {
    "fail_alerted": true,
-   "fails": 383,
+   "fails": 384,
    "last_count": 15,
    "seeded": true
   },
   "trackr": {
    "fail_alerted": false,
    "fails": 0,
-   "last_count": 30,
+   "last_count": 33,
    "seeded": true
   }
  },
