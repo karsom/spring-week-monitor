@@ -1123,6 +1123,30 @@
    ],
    "url": "https://jobs.ca-cib.com/job/job-2027-summer-internship-risk-department_116700.aspx?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
   },
+  "trackr:dth1z6oygc": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Hudson River Trading",
+   "deadline": "",
+   "first_seen": {
+    "trackr": "2026-12-16T17:00:59Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "trackr": [
+     "dth1z6oygc"
+    ]
+   },
+   "lag": {},
+   "nc": "hudson river trading",
+   "note": "",
+   "title": "Explore HRT",
+   "tk": [
+    "explore",
+    "hrt"
+   ],
+   "url": "https://www.hudsonrivertrading.com/hrt-job/explore-hrt/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
   "trackr:ea1ueewuzr": {
    "alerted": true,
    "attempts": 0,
@@ -1182,6 +1206,30 @@
     "summer"
    ],
    "url": "https://jobs.ca-cib.com/job/job-2027-summer-internship-global-markets-division_116697.aspx?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
+  "trackr:fkzf25st95": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "DRW",
+   "deadline": "22 Jan",
+   "first_seen": {
+    "trackr": "2026-12-16T17:00:59Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "trackr": [
+     "fkzf25st95"
+    ]
+   },
+   "lag": {},
+   "nc": "drw",
+   "note": "Rolling",
+   "title": "Discover DRW",
+   "tk": [
+    "discover",
+    "drw"
+   ],
+   "url": "https://job-boards.greenhouse.io/drweng/jobs/8485009?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&gh_src=Trackr"
   },
   "trackr:ft8e2j9o7q": {
    "alerted": true,
@@ -2857,14 +2905,14 @@
  "sources": {
   "simplytk": {
    "fail_alerted": true,
-   "fails": 631,
+   "fails": 632,
    "last_count": 15,
    "seeded": true
   },
   "trackr": {
    "fail_alerted": false,
    "fails": 0,
-   "last_count": 32,
+   "last_count": 33,
    "seeded": true
   }
  },
