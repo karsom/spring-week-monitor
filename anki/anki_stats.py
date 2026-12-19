@@ -27,7 +27,11 @@ def local_tz(now_utc: dt.datetime) -> ZoneInfo:
 
 
 def download_collection() -> Collection:
-    user, pw = os.environ["ANKIWEB_USER"], os.environ["ANKIWEB_PASS"]
+    # Secrets typed on a phone often pick up a trailing space/newline; AnkiWeb then rejects them.
+    user = os.environ["ANKIWEB_USER"].strip().lower()
+    pw = os.environ["ANKIWEB_PASS"].strip("\r\n ")
+    print(f"login user: {user[:3]}***@{user.split('@')[-1] if '@' in user else '?'} "
+          f"(len {len(user)}); password length {len(pw)}, first char upper: {pw[:1].isupper()}")
     folder = tempfile.mkdtemp()
     col = Collection(os.path.join(folder, "collection.anki2"))
     auth = col.sync_login(user, pw, None)
