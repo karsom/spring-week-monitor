@@ -1,0 +1,63 @@
+name: Anki stats
+
+# Read-only snapshot of Karan's Anki progress for the adaptive calendar task.
+# Downloads the collection from AnkiWeb (never uploads) and commits stats to the
+# `anki-stats` branch. 3 runs/day (~90 billed min/month) to stay inside the free
+# Actions pool next to the spring-week monitor.
+on:
+  schedule:
+    - cron: "50 23,15 * * *"   # 05:20 / 21:20 IST, ~35 min before the calendar task
+    - cron: "20 21 * * *"      # 21:20 London, for the evening check after 7 Jan
+  workflow_dispatch:
+
+concurrency:
+  group: anki-stats
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: anki
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: anki/requirements.txt
+
+      - name: Install Anki library
+        run: pip install -r anki/requirements.txt
+
+      - name: Download collection and compute stats
+        env:
+          ANKIWEB_USER: ${{ secrets.ANKIWEB_USER }}
+          ANKIWEB_PASS: ${{ secrets.ANKIWEB_PASS }}
+          OUT: ${{ runner.temp }}/latest.json
+        run: python anki/anki_stats.py
+
+      - name: Commit to anki-stats branch
+        env:
+          SNAP: ${{ runner.temp }}/latest.json
+        run: |
+          git config user.name "anki-stats-bot"
+          git config user.email "actions@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin anki-stats >/dev/null; then
+            git fetch --depth 1 origin anki-stats
+            git worktree add "$RUNNER_TEMP/out" FETCH_HEAD
+            cd "$RUNNER_TEMP/out" && git checkout -B anki-stats
+          else
+            git worktree add --orphan -b anki-stats "$RUNNER_TEMP/out"
+            cd "$RUNNER_TEMP/out"
+          fi
+          cp "$SNAP" latest.json
+          python -c "import json;print(json.dumps(json.load(open('latest.json'))))" >> history.jsonl
+          git add latest.json history.jsonl
+          git commit -m "Anki stats $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push origin anki-stats
