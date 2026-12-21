@@ -1,26 +1,26 @@
 {
-  "generated_at_utc": "2026-12-20T19:38:17+00:00",
-  "local_time": "2026-12-21T01:08+05:30",
+  "generated_at_utc": "2026-12-21T00:24:45+00:00",
+  "local_time": "2026-12-21T05:54+05:30",
   "timezone": "Asia/Kolkata",
-  "anki_day": "2026-12-20",
+  "anki_day": "2026-12-21",
   "deck_scope": "whole collection (deck 'Econ' not found)",
   "today_so_far": {
+    "date": "2026-12-21",
+    "minutes": 0.0,
+    "reviews": 0,
+    "new_introduced": 0
+  },
+  "yesterday": {
     "date": "2026-12-20",
     "minutes": 4.0,
     "reviews": 36,
     "new_introduced": 0
   },
-  "yesterday": {
+  "day_before": {
     "date": "2026-12-19",
     "minutes": 19.0,
     "reviews": 126,
     "new_introduced": 41
-  },
-  "day_before": {
-    "date": "2026-12-18",
-    "minutes": 0.0,
-    "reviews": 0,
-    "new_introduced": 0
   },
   "due_now": 28,
   "unseen_new": 384,
