@@ -514,6 +514,29 @@
    ],
    "url": "https://db.recsolu.com/jobs/1aq_EjMUnnCALoWjqq-y5A"
   },
+  "trackr:083s54pccy": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Oracle",
+   "deadline": "",
+   "first_seen": {
+    "trackr": "2026-12-21T23:30:51Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "trackr": [
+     "083s54pccy"
+    ]
+   },
+   "lag": {},
+   "nc": "oracle",
+   "note": "Rolling",
+   "title": "Intern",
+   "tk": [
+    "intern"
+   ],
+   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/jobs?keyword=%22intern%22&mode=location&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&iis=Trackr&sType=Trackr"
+  },
   "trackr:10aippe44p": {
    "alerted": true,
    "attempts": 0,
@@ -2930,14 +2953,14 @@
  "sources": {
   "simplytk": {
    "fail_alerted": true,
-   "fails": 905,
+   "fails": 906,
    "last_count": 15,
    "seeded": true
   },
   "trackr": {
    "fail_alerted": false,
    "fails": 0,
-   "last_count": 28,
+   "last_count": 29,
    "seeded": true
   }
  },
