@@ -812,6 +812,31 @@
    ],
    "url": "https://careers.sig.com/jobs/11573?lang=en-us&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
   },
+  "trackr:960bh4sewa": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Citadel Securities",
+   "deadline": "19 Feb",
+   "first_seen": {
+    "trackr": "2026-12-21T17:01:04Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "trackr": [
+     "960bh4sewa"
+    ]
+   },
+   "lag": {},
+   "nc": "citadel securities",
+   "note": "Rolling",
+   "title": "Citadel Securities Spark",
+   "tk": [
+    "citadel",
+    "securities",
+    "spark"
+   ],
+   "url": "https://www.citadelsecurities.com/careers/programs-and-events/citadel-securities-spark/apply-london/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
   "trackr:aem9hjuzib": {
    "alerted": true,
    "attempts": 0,
@@ -1262,7 +1287,7 @@
    "alerted": true,
    "attempts": 0,
    "company": "Fidelity International",
-   "deadline": "",
+   "deadline": "3 Feb",
    "first_seen": {
     "trackr": "2026-11-16T14:30:47Z"
    },
@@ -1283,7 +1308,7 @@
    "alerted": true,
    "attempts": 0,
    "company": "Fidelity International",
-   "deadline": "",
+   "deadline": "31 Jan",
    "first_seen": {
     "trackr": "2026-11-16T14:30:47Z"
    },
@@ -2905,14 +2930,14 @@
  "sources": {
   "simplytk": {
    "fail_alerted": true,
-   "fails": 891,
+   "fails": 892,
    "last_count": 15,
    "seeded": true
   },
   "trackr": {
    "fail_alerted": false,
    "fails": 0,
-   "last_count": 33,
+   "last_count": 28,
    "seeded": true
   }
  },
