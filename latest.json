@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-22T02:41:26+00:00",
-  "local_time": "2026-12-22T08:11+05:30",
+  "generated_at_utc": "2026-12-22T04:22:25+00:00",
+  "local_time": "2026-12-22T09:52+05:30",
   "timezone": "Asia/Kolkata",
   "anki_day": "2026-12-22",
   "deck_scope": "whole collection (deck 'Econ' not found)",
@@ -22,7 +22,7 @@
     "reviews": 84,
     "new_introduced": 19
   },
-  "due_now": 49,
+  "due_now": 53,
   "unseen_new": 365,
   "unseen_by_module": {
     "ECON0002": 0,
