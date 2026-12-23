@@ -1,13 +1,19 @@
 name: Anki stats
 
 # Read-only snapshot of Karan's Anki progress for the adaptive calendar task.
-# Downloads the collection from AnkiWeb (never uploads) and commits stats to the
-# `anki-stats` branch. 3 runs/day (~90 billed min/month) to stay inside the free
-# Actions pool next to the spring-week monitor.
+# Downloads the collection from AnkiWeb (never uploads) and commits counts to the
+# `anki-stats` branch, which the task reads without a login at
+# https://raw.githubusercontent.com/karsom/spring-week-monitor/anki-stats/latest.json
+# So this repo must stay PUBLIC until 13 Jan 2027 (this also makes Actions minutes free).
+# Logs are public: never print anything about the credentials.
 on:
+  # GitHub's own cron ran up to 7 hours late. The monitor is started punctually from
+  # outside every 30 min, so run after it; the freshness check keeps this to about hourly.
+  workflow_run:
+    workflows: ["Spring week monitor"]
+    types: [completed]
   schedule:
-    - cron: "50 23,15 * * *"   # 05:20 / 21:20 IST, ~35 min before the calendar task
-    - cron: "20 21 * * *"      # 21:20 London, for the evening check after 7 Jan
+    - cron: "52 * * * *"   # fallback
   workflow_dispatch:
 
 concurrency:
@@ -22,20 +28,34 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - name: Skip if the last snapshot is under 50 minutes old
+        id: fresh
+        run: |
+          skip=false
+          if [ "$GITHUB_EVENT_NAME" != "workflow_dispatch" ]; then
+            last=$(curl -fsSL "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/anki-stats/latest.json" | jq -r .generated_at_utc || true)
+            if [ -n "$last" ] && [ $(( $(date +%s) - $(date -d "$last" +%s) )) -lt 3000 ]; then skip=true; fi
+          fi
+          echo "skip=$skip" >> "$GITHUB_OUTPUT"
+
       - uses: actions/checkout@v4
+        if: steps.fresh.outputs.skip != 'true'
         with:
           sparse-checkout: anki
 
       - uses: actions/setup-python@v5
+        if: steps.fresh.outputs.skip != 'true'
         with:
           python-version: "3.12"
           cache: pip
           cache-dependency-path: anki/requirements.txt
 
       - name: Install Anki library
+        if: steps.fresh.outputs.skip != 'true'
         run: pip install -r anki/requirements.txt
 
       - name: Download collection and compute stats
+        if: steps.fresh.outputs.skip != 'true'
         env:
           ANKIWEB_USER: ${{ secrets.ANKIWEB_USER }}
           ANKIWEB_PASS: ${{ secrets.ANKIWEB_PASS }}
@@ -43,6 +63,7 @@ jobs:
         run: python anki/anki_stats.py
 
       - name: Commit to anki-stats branch
+        if: steps.fresh.outputs.skip != 'true'
         env:
           SNAP: ${{ runner.temp }}/latest.json
         run: |
