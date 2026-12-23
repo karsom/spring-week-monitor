@@ -744,6 +744,36 @@
    ],
    "url": "https://firstventure.bendingspoons.com/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
   },
+  "trackr:5jdpva0o4b": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Sculptor Capital Management",
+   "deadline": "",
+   "first_seen": {
+    "trackr": "2026-12-23T10:30:50Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "trackr": [
+     "5jdpva0o4b"
+    ]
+   },
+   "lag": {},
+   "nc": "sculptor capital management",
+   "note": "Rolling",
+   "title": "Real Estate Intern, Acquisitions (NY-based, London Track) – Summer 2028",
+   "tk": [
+    "acquisitions",
+    "based",
+    "estate",
+    "intern",
+    "ny",
+    "real",
+    "summer",
+    "track"
+   ],
+   "url": "https://sculptor.wd12.myworkdayjobs.com/Sculptor_External_Career_Site/job/New-York-NY/Real-Estate-Intern--Acquisitions--NY-based--London-Track----Summer-2028_JR1107?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr"
+  },
   "trackr:5nft0bdspe": {
    "alerted": true,
    "attempts": 0,
@@ -2953,14 +2983,14 @@
  "sources": {
   "simplytk": {
    "fail_alerted": true,
-   "fails": 981,
+   "fails": 982,
    "last_count": 15,
    "seeded": true
   },
   "trackr": {
    "fail_alerted": false,
    "fails": 0,
-   "last_count": 29,
+   "last_count": 30,
    "seeded": true
   }
  },
