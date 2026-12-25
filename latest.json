@@ -1,20 +1,20 @@
 {
-  "generated_at_utc": "2026-12-24T23:31:11+00:00",
-  "local_time": "2026-12-25T05:01+05:30",
+  "generated_at_utc": "2026-12-25T00:31:30+00:00",
+  "local_time": "2026-12-25T06:01+05:30",
   "timezone": "Asia/Kolkata",
   "anki_day": "2026-12-25",
   "scope": "tag:Econ",
-  "last_review_local": "2026-12-24T19:29+05:30",
+  "last_review_local": "2026-12-25T05:17+05:30",
   "today_so_far": {
     "date": "2026-12-25",
-    "minutes": 0.0,
-    "reviews": 0,
+    "minutes": 0.3,
+    "reviews": 1,
     "new_introduced": 0
   },
   "yesterday": {
     "date": "2026-12-24",
-    "minutes": 6.9,
-    "reviews": 38,
+    "minutes": 12.3,
+    "reviews": 74,
     "new_introduced": 0
   },
   "day_before": {
@@ -26,14 +26,14 @@
   "last_7_days": [
     {
       "date": "2026-12-25",
-      "minutes": 0.0,
-      "reviews": 0,
+      "minutes": 0.3,
+      "reviews": 1,
       "new_introduced": 0
     },
     {
       "date": "2026-12-24",
-      "minutes": 6.9,
-      "reviews": 38,
+      "minutes": 12.3,
+      "reviews": 74,
       "new_introduced": 0
     },
     {
@@ -67,11 +67,11 @@
       "new_introduced": 39
     }
   ],
-  "due_now": 28,
+  "due_now": 16,
   "due_by_module": {
-    "ECON0002": 13,
-    "ECON0005": 7,
-    "ECON0010": 8
+    "ECON0002": 8,
+    "ECON0005": 2,
+    "ECON0010": 6
   },
   "unseen_new": 878,
   "unseen_by_module": {
@@ -84,6 +84,6 @@
     "ECON0005": 254,
     "ECON0010": 169
   },
-  "true_retention_7d_pct": 94.1,
-  "mature_review_count_7d": 17
+  "true_retention_7d_pct": 95.2,
+  "mature_review_count_7d": 21
 }
