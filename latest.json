@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-26T11:31:21+00:00",
-  "local_time": "2026-12-26T17:01+05:30",
+  "generated_at_utc": "2026-12-26T12:31:12+00:00",
+  "local_time": "2026-12-26T18:01+05:30",
   "timezone": "Asia/Kolkata",
   "anki_day": "2026-12-26",
   "scope": "tag:Econ",
-  "last_review_local": "2026-12-25T05:17+05:30",
+  "last_review_local": "2026-12-25T18:09+05:30",
   "today_so_far": {
     "date": "2026-12-26",
     "minutes": 0.0,
@@ -13,8 +13,8 @@
   },
   "yesterday": {
     "date": "2026-12-25",
-    "minutes": 0.3,
-    "reviews": 1,
+    "minutes": 0.8,
+    "reviews": 3,
     "new_introduced": 0
   },
   "day_before": {
@@ -32,8 +32,8 @@
     },
     {
       "date": "2026-12-25",
-      "minutes": 0.3,
-      "reviews": 1,
+      "minutes": 0.8,
+      "reviews": 3,
       "new_introduced": 0
     },
     {
