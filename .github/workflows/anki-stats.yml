@@ -26,7 +26,7 @@ permissions:
 jobs:
   stats:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10  # leaves room for the retries
     steps:
       - name: Skip if the last snapshot is under 50 minutes old
         id: fresh
@@ -66,19 +66,4 @@ jobs:
         if: steps.fresh.outputs.skip != 'true'
         env:
           SNAP: ${{ runner.temp }}/latest.json
-        run: |
-          git config user.name "anki-stats-bot"
-          git config user.email "actions@users.noreply.github.com"
-          if git ls-remote --exit-code --heads origin anki-stats >/dev/null; then
-            git fetch --depth 1 origin anki-stats
-            git worktree add "$RUNNER_TEMP/out" FETCH_HEAD
-            cd "$RUNNER_TEMP/out" && git checkout -B anki-stats
-          else
-            git worktree add --orphan -b anki-stats "$RUNNER_TEMP/out"
-            cd "$RUNNER_TEMP/out"
-          fi
-          cp "$SNAP" latest.json
-          python -c "import json;print(json.dumps(json.load(open('latest.json'))))" >> history.jsonl
-          git add latest.json history.jsonl
-          git commit -m "Anki stats $(date -u +%Y-%m-%dT%H:%MZ)"
-          git push origin anki-stats
+        run: bash anki/publish_snapshot.sh
