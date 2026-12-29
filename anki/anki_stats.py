@@ -11,14 +11,17 @@ import json
 import os
 import sys
 import tempfile
+import time
 from zoneinfo import ZoneInfo
 
 from anki.collection import Collection
+from anki.errors import NetworkError, SyncError, SyncErrorKind
 from anki.sync_pb2 import SyncCollectionResponse
 
 SCOPE = "tag:Econ"  # every exam card carries an Econ::MODULE::... tag; decks get renamed, tags do not
 MODULES = {"ECON0002": "Econ::ECON0002*", "ECON0005": "Econ::ECON0005*", "ECON0010": "Econ::ECON0010*"}
 BACK_IN_LONDON = dt.date(2027, 1, 7)  # India / Sri Lanka (UTC+5:30) before this date
+RETRY_WAITS = (30, 90)  # seconds; AnkiWeb sometimes answers "429 Too Many Requests", so back off
 
 
 def local_tz(now_utc: dt.datetime) -> ZoneInfo:
@@ -43,6 +46,21 @@ def download_collection() -> Collection:
         col.full_upload_or_download(auth=auth, server_usn=out.server_media_usn, upload=False)
         col.reopen(after_full_sync=True)
     return col
+
+
+def download_with_retry() -> Collection:
+    """Retry brief AnkiWeb failures. Each attempt starts again from an empty local collection."""
+    for wait in RETRY_WAITS:
+        try:
+            return download_collection()
+        except (NetworkError, SyncError) as e:
+            # A rejected login will not fix itself, and repeating it could lock the account.
+            if isinstance(e, SyncError) and e.kind == SyncErrorKind.AUTH:
+                raise
+            # Only the error type: this log is public.
+            print(f"AnkiWeb download failed ({type(e).__name__}); retrying in {wait}s", file=sys.stderr, flush=True)
+            time.sleep(wait)
+    return download_collection()
 
 
 def day_start_ms(day: dt.date, tz: ZoneInfo, rollover: int) -> int:
@@ -110,7 +128,7 @@ def main() -> None:
     if len(sys.argv) == 3 and sys.argv[1] == "--local":
         col = Collection(sys.argv[2])
     else:
-        col = download_collection()
+        col = download_with_retry()
     data = stats(col)
     col.close()
     out = os.environ.get("OUT", "latest.json")
