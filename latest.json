@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-31T12:01:20+00:00",
-  "local_time": "2026-12-31T17:31+05:30",
+  "generated_at_utc": "2026-12-31T13:01:24+00:00",
+  "local_time": "2026-12-31T18:31+05:30",
   "timezone": "Asia/Kolkata",
   "anki_day": "2026-12-31",
   "scope": "tag:Econ",
@@ -13,8 +13,8 @@
   },
   "yesterday": {
     "date": "2026-12-30",
-    "minutes": 11.6,
-    "reviews": 26,
+    "minutes": 12.1,
+    "reviews": 28,
     "new_introduced": 0
   },
   "day_before": {
@@ -32,8 +32,8 @@
     },
     {
       "date": "2026-12-30",
-      "minutes": 11.6,
-      "reviews": 26,
+      "minutes": 12.1,
+      "reviews": 28,
       "new_introduced": 0
     },
     {
@@ -67,9 +67,9 @@
       "new_introduced": 0
     }
   ],
-  "due_now": 133,
+  "due_now": 135,
   "due_by_module": {
-    "ECON0002": 45,
+    "ECON0002": 47,
     "ECON0005": 37,
     "ECON0010": 51
   },
