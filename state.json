@@ -2697,6 +2697,29 @@
    "tk": [],
    "url": "https://apply.careers.hsbc.com/emergingtalent/job/London-Corporate-and-Institutional-Banking-Spring-Insight-Programme-E14-5HQ/1376330157/?feedId=434057&utm_source=Trackr&utm_campaign=UK_Finance_2027&utm_medium=tracker"
   },
+  "trackr:vncsukqcci": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "Fenchurch Advisory",
+   "deadline": "24 Jan",
+   "first_seen": {
+    "trackr": "2026-12-31T14:30:52Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "trackr": [
+     "vncsukqcci"
+    ]
+   },
+   "lag": {},
+   "nc": "fenchurch advisory",
+   "note": "Rolling · Eligibility: Women",
+   "title": "2027 Female Insight Week",
+   "tk": [
+    "female"
+   ],
+   "url": "https://apptrkr.io/fenchurch-advisory/fenchurch-advisory-2026-2027/fenchurch-2027-female-insight-week-uk?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027"
+  },
   "trackr:wa26gblfe1": {
    "alerted": true,
    "attempts": 0,
@@ -2918,6 +2941,27 @@
    ],
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210795382/?utm_medium=tracker&utm_source=Trackr&utm_campaign=UK_Finance_2027&iis=Trackr&sType=Trackr"
   },
+  "trackr:yfy1p5nt06": {
+   "alerted": true,
+   "attempts": 0,
+   "company": "PJT Partners",
+   "deadline": "",
+   "first_seen": {
+    "trackr": "2026-12-31T14:30:52Z"
+   },
+   "first_source": "trackr",
+   "ids": {
+    "trackr": [
+     "yfy1p5nt06"
+    ]
+   },
+   "lag": {},
+   "nc": "pjt partners",
+   "note": "Rolling",
+   "title": "2027 Spring Insight Programme",
+   "tk": [],
+   "url": "https://pjtpartners.wd1.myworkdayjobs.com/en-US/Students/job/London/PJT-2027-Spring-Insight-Programme--London-_R0003635?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr"
+  },
   "trackr:zm5uycs3gt": {
    "alerted": true,
    "attempts": 0,
@@ -2983,14 +3027,14 @@
  "sources": {
   "simplytk": {
    "fail_alerted": true,
-   "fails": 1403,
+   "fails": 1404,
    "last_count": 15,
    "seeded": true
   },
   "trackr": {
    "fail_alerted": false,
    "fails": 0,
-   "last_count": 30,
+   "last_count": 32,
    "seeded": true
   }
  },
