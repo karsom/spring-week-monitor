@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2027-01-01T08:01:18+00:00",
-  "local_time": "2027-01-01T13:31+05:30",
+  "generated_at_utc": "2027-01-01T09:01:40+00:00",
+  "local_time": "2027-01-01T14:31+05:30",
   "timezone": "Asia/Kolkata",
   "anki_day": "2027-01-01",
   "scope": "tag:Econ",
@@ -67,11 +67,11 @@
       "new_introduced": 0
     }
   ],
-  "due_now": 89,
+  "due_now": 105,
   "due_by_module": {
     "ECON0002": 43,
-    "ECON0005": 16,
-    "ECON0010": 30
+    "ECON0005": 18,
+    "ECON0010": 44
   },
   "unseen_new": 833,
   "unseen_by_module": {
